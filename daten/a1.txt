@@ -1,0 +1,158 @@
+bok | hallo, tschüss | au | gr | *Bok*, kako si? | Hallo, wie geht es dir? | Lockerer Gruß unter Freunden, beim Kommen und beim Gehen.
+dobar dan | guten Tag | au | gr | *Dobar dan*, izvolite! | Guten Tag, bitte schön!
+dobro jutro | guten Morgen | au | gr | *Dobro jutro*, jesi li dobro spavao? | Guten Morgen, hast du gut geschlafen?
+dobra večer | guten Abend | au | gr | *Dobra večer*, imate li slobodan stol? | Guten Abend, haben Sie einen freien Tisch?
+laku noć | gute Nacht | au | gr | *Laku noć*, vidimo se sutra. | Gute Nacht, wir sehen uns morgen.
+doviđenja | auf Wiedersehen | au | gr | Hvala i *doviđenja*! | Danke und auf Wiedersehen!
+hvala | danke | au | gr | *Hvala* na pomoći. | Danke für die Hilfe. | „Danke für“ heißt „hvala na“ (+ Lokativ).
+molim | bitte | au | gr | Jednu kavu, *molim*. | Einen Kaffee, bitte. | Heißt auch „Wie bitte?“ und „Gern geschehen“.
+izvolite | bitte schön, hier bitte | au | gr | *Izvolite*, vaš račun. | Bitte schön, Ihre Rechnung. | Sagt man, wenn man etwas gibt oder nach dem Wunsch fragt.
+oprostite | entschuldigen Sie, Entschuldigung | au | gr | *Oprostite*, gdje je kolodvor? | Entschuldigen Sie, wo ist der Bahnhof? | Zu einem Freund sagt man „oprosti“. ;; =oprosti
+da | ja, dass | w | gr | *Da*, razumijem. | Ja, ich verstehe. | Heißt am Satzanfang „ja“, im Satz „dass“.
+ne | nein, nicht | w | gr | *Ne*, ne želim kavu. | Nein, ich möchte keinen Kaffee. | Steht vor dem Verb und verneint es.
+možda | vielleicht | av | gr | *Možda* dolazim sutra. | Vielleicht komme ich morgen.
+Kako si? | Wie geht es dir? | au | gr | Bok Ana, *kako si*? | Hallo Ana, wie geht es dir? | Höflich: „Kako ste?“
+dobro | gut (Adverb) | av | gr | *Dobro* govoriš hrvatski. | Du sprichst gut Kroatisch. | Als Antwort auf „Kako si?“ passt „Dobro sam“.
+Kako se zoveš? | Wie heißt du? | au | gr | *Kako se zoveš*? Zovem se Marko. | Wie heißt du? Ich heiße Marko. | Höflich: „Kako se zovete?“
+drago mi je | freut mich | au | gr | Ja sam Ivana. *Drago mi je*. | Ich bin Ivana. Freut mich.
+ne razumijem | ich verstehe nicht | au | gr | Oprostite, *ne razumijem*. | Entschuldigung, ich verstehe nicht.
+živjeli | prost, zum Wohl | au | es | *Živjeli*! Na zdravlje! | Prost! Auf die Gesundheit!
+tko | wer | w | gr | *Tko* je to? | Wer ist das? | Im Akkusativ „koga“ (wen).
+što | was | w | gr | *Što* radiš? | Was machst du? | In Dalmatien hört man „ča“ oder „šta“. ;; =šta
+gdje | wo | w | gr | *Gdje* stanuješ? | Wo wohnst du? | „Wohin“ heißt „kamo“ und „woher“ heißt „odakle“.
+kamo | wohin | w | gr | *Kamo* ideš? | Wohin gehst du?
+kada | wann | w | gr | *Kada* dolazi autobus? | Wann kommt der Bus? | Kurzform: „kad“. ;; =kad
+zašto | warum | w | gr | *Zašto* učiš hrvatski? | Warum lernst du Kroatisch? | Die Antwort beginnt mit „zato što“ oder „jer“.
+kako | wie | w | gr | *Kako* se to kaže na hrvatskom? | Wie sagt man das auf Kroatisch?
+koliko | wie viel, wie viele | w | gr | *Koliko* to košta? | Wie viel kostet das? | Danach steht der Genitiv: „koliko vode“.
+koji | welcher | w | gr | *Koji* autobus ide u centar? | Welcher Bus fährt ins Zentrum? | Weiblich „koja“, sächlich „koje“.
+ja | ich | w | gr | *Ja* sam iz Njemačke. | Ich bin aus Deutschland. | Wird meist weggelassen, weil das Verb die Person schon zeigt.
+ti | du | w | gr | A *ti*? Odakle si? | Und du? Woher bist du?
+on | er | w | gr | *On* je moj brat. | Er ist mein Bruder.
+ona | sie (Einzahl) | w | gr | *Ona* radi u bolnici. | Sie arbeitet im Krankenhaus. | „Sie“ in der Mehrzahl ist „oni“, bei nur Frauen „one“.
+mi | wir | w | gr | *Mi* živimo u Zagrebu. | Wir leben in Zagreb.
+vi | ihr, Sie | w | gr | Jeste li *vi* gospođa Horvat? | Sind Sie Frau Horvat? | Höfliche Anrede und Mehrzahl zugleich.
+oni | sie (Mehrzahl) | w | gr | *Oni* su na moru. | Sie sind am Meer.
+moj | mein | w | gr | Ovo je *moj* prijatelj Luka. | Das ist mein Freund Luka. | Weiblich „moja“, sächlich „moje“.
+ovaj | dieser | w | gr | *Ovaj* sendvič je dobar. | Dieses Sandwich ist gut. | Weiblich „ova“, sächlich „ovo“.
+i | und, auch | w | gr | Kruh *i* maslac, molim. | Brot und Butter, bitte.
+ili | oder | w | gr | Čaj *ili* kava? | Tee oder Kaffee?
+ali | aber | w | gr | Umoran sam, *ali* sretan. | Ich bin müde, aber glücklich.
+u | in | w | gr | Živim *u* Splitu. | Ich lebe in Split. | Wo? mit Lokativ, wohin? mit Akkusativ.
+na | auf, an | w | gr | Knjiga je *na* stolu. | Das Buch ist auf dem Tisch. | Wo? mit Lokativ, wohin? mit Akkusativ.
+s | mit | w | gr | Idem u kino *s* prijateljem. | Ich gehe mit einem Freund ins Kino. | Mit Instrumental. Vor s, z, š, ž sagt man „sa“. ;; =sa
+bez | ohne | w | gr | Kavu *bez* šećera, molim. | Einen Kaffee ohne Zucker, bitte. | Mit Genitiv.
+za | für | w | gr | Ovaj dar je *za* tebe. | Dieses Geschenk ist für dich. | Mit Akkusativ.
+jedan | eins, ein | w | zz | Imam samo *jedan* euro. | Ich habe nur einen Euro. | Weiblich „jedna“, sächlich „jedno“.
+dva | zwei | w | zz | *Dva* piva, molim. | Zwei Bier, bitte. | Weiblich „dvije“: „dvije kave“. Nach 2, 3 und 4 steht der Genitiv Singular.
+tri | drei | w | zz | Imamo *tri* psa. | Wir haben drei Hunde.
+četiri | vier | w | zz | Stol za *četiri* osobe, molim. | Einen Tisch für vier Personen, bitte.
+pet | fünf | w | zz | Dolazim za *pet* minuta. | Ich komme in fünf Minuten. | Ab 5 steht der Genitiv Plural.
+šest | sechs | w | zz | Radim *šest* dana u tjednu. | Ich arbeite sechs Tage in der Woche.
+sedam | sieben | w | zz | Tjedan ima *sedam* dana. | Die Woche hat sieben Tage.
+osam | acht | w | zz | Ustajem u *osam* sati. | Ich stehe um acht Uhr auf.
+devet | neun | w | zz | Trgovina otvara u *devet*. | Das Geschäft öffnet um neun.
+deset | zehn | w | zz | To košta *deset* eura. | Das kostet zehn Euro.
+dvadeset | zwanzig | w | zz | Ona ima *dvadeset* godina. | Sie ist zwanzig Jahre alt. | Alter mit „imati“: Man „hat“ Jahre.
+sto | hundert | w | zz | Do grada je *sto* kilometara. | Bis zur Stadt sind es hundert Kilometer.
+danas | heute | av | zz | *Danas* je lijep dan. | Heute ist ein schöner Tag.
+sutra | morgen | av | zz | *Sutra* idemo na plažu. | Morgen gehen wir an den Strand.
+jučer | gestern | av | zz | *Jučer* sam bio doma. | Gestern war ich zu Hause.
+sada | jetzt | av | zz | *Sada* nemam vremena. | Jetzt habe ich keine Zeit. | Kurzform: „sad“. ;; =sad
+uvijek | immer | av | zz | *Uvijek* pijem kavu ujutro. | Ich trinke morgens immer Kaffee.
+nikad | nie, niemals | av | zz | *Nikad* ne kasnim. | Ich komme nie zu spät. | Doppelte Verneinung: Das „ne“ vor dem Verb bleibt. ;; =nikada
+često | oft | av | zz | *Često* idem u kino. | Ich gehe oft ins Kino.
+ponekad | manchmal | av | zz | *Ponekad* kuham navečer. | Manchmal koche ich abends.
+ovdje | hier | av | gr | *Ovdje* je vrlo mirno. | Hier ist es sehr ruhig. | Umgangssprachlich auch „tu“. ;; =tu
+tamo | dort, dorthin | av | gr | *Tamo* je plaža. | Dort ist der Strand.
+malo | wenig, ein bisschen | av | gr | Govorim *malo* hrvatski. | Ich spreche ein bisschen Kroatisch.
+puno | viel | av | gr | Hvala *puno*! | Vielen Dank! | Mit Genitiv: „puno ljudi“. Gleichbedeutend: „mnogo“. ;; =mnogo
+vrlo | sehr | av | gr | Ovo je *vrlo* dobro. | Das ist sehr gut. | Gleichbedeutend und im Alltag häufiger: „jako“. ;; =jako
+dan | der Tag | nm | zz | Želim ti lijep *dan*. | Ich wünsche dir einen schönen Tag. | Mehrzahl: dani.
+noć | die Nacht | nf | zz | *Noć* je topla. | Die Nacht ist warm. | Weiblich, obwohl es nicht auf -a endet.
+jutro | der Morgen | nn | zz | Volim mirno *jutro*. | Ich mag einen ruhigen Morgen.
+tjedan | die Woche | nm | zz | Ovaj *tjedan* puno radim. | Diese Woche arbeite ich viel. | In Bosnien und Serbien sagt man „sedmica“ oder „nedjelja“.
+godina | das Jahr | nf | zz | Sretna Nova *godina*! | Frohes neues Jahr!
+sat | die Stunde, die Uhr | nm | zz | Čekam već jedan *sat*. | Ich warte schon eine Stunde. | „Koliko je sati?“ heißt „Wie spät ist es?“
+vrijeme | die Zeit, das Wetter | nn | zz | Danas je lijepo *vrijeme*. | Heute ist schönes Wetter. | Genitiv: vremena.
+ponedjeljak | der Montag | nm | zz | *Ponedjeljak* je prvi dan u tjednu. | Montag ist der erste Tag der Woche. | „Am Montag“ heißt „u ponedjeljak“.
+subota | der Samstag | nf | zz | *Subota* je moj slobodan dan. | Samstag ist mein freier Tag. | ~Sonnabend
+nedjelja | der Sonntag | nf | zz | *Nedjelja* je dan za obitelj. | Sonntag ist der Tag für die Familie.
+čovjek | der Mensch, der Mann | nm | me | On je dobar *čovjek*. | Er ist ein guter Mensch. | Mehrzahl unregelmäßig: ljudi.
+žena | die Frau | nf | me | Ta *žena* je moja učiteljica. | Diese Frau ist meine Lehrerin. | „Moja žena“ heißt „meine Ehefrau“. ;; ~Ehefrau
+muškarac | der Mann | nm | me | Tko je onaj *muškarac*? | Wer ist jener Mann? | „Ehemann“ heißt „muž“.
+muž | der Ehemann | nm | me | Moj *muž* dobro kuha. | Mein Mann kocht gut. | ~Mann, Gatte
+dijete | das Kind | nn | me | *Dijete* spava. | Das Kind schläft. | Mehrzahl unregelmäßig: djeca.
+obitelj | die Familie | nf | me | Moja *obitelj* živi u Zadru. | Meine Familie lebt in Zadar. | Weiblich ohne -a. In Bosnien und Serbien: „porodica“.
+majka | die Mutter | nf | me | Moja *majka* je iz Rijeke. | Meine Mutter ist aus Rijeka. | „Mama“ heißt auch auf Kroatisch „mama“.
+otac | der Vater | nm | me | Moj *otac* radi u banci. | Mein Vater arbeitet in einer Bank. | Genitiv: oca. „Papa“ heißt „tata“.
+brat | der Bruder | nm | me | Moj *brat* ima dvije kćeri. | Mein Bruder hat zwei Töchter. | Mehrzahl: braća.
+sestra | die Schwester | nf | me | Moja *sestra* studira u Zagrebu. | Meine Schwester studiert in Zagreb.
+sin | der Sohn | nm | me | Naš *sin* ide u školu. | Unser Sohn geht zur Schule.
+kći | die Tochter | nf | me | Njihova *kći* ima pet godina. | Ihre Tochter ist fünf Jahre alt. | Akkusativ „kćer“. Umgangssprachlich auch „kćerka“. ;; =kćer, kćerka
+prijatelj | der Freund | nm | me | Luka je moj najbolji *prijatelj*. | Luka ist mein bester Freund. | Weiblich: prijateljica.
+ime | der Name, der Vorname | nn | me | Moje *ime* je Petra. | Mein Name ist Petra. | Genitiv: imena.
+kuća | das Haus | nf | zu | Naša *kuća* ima vrt. | Unser Haus hat einen Garten. | „Nach Hause“ heißt „kući“ oder „doma“.
+stan | die Wohnung | nm | zu | *Stan* je malen, ali lijep. | Die Wohnung ist klein, aber schön.
+soba | das Zimmer | nf | zu | Je li *soba* slobodna? | Ist das Zimmer frei?
+kuhinja | die Küche | nf | zu | *Kuhinja* je lijevo. | Die Küche ist links.
+kupaonica | das Badezimmer | nf | zu | Gdje je *kupaonica*? | Wo ist das Badezimmer? | ~Bad
+stol | der Tisch | nm | zu | Ovaj *stol* je slobodan. | Dieser Tisch ist frei.
+stolica | der Stuhl | nf | zu | Treba nam još jedna *stolica*. | Wir brauchen noch einen Stuhl.
+krevet | das Bett | nm | zu | *Krevet* je udoban. | Das Bett ist bequem.
+vrata | die Tür | np | zu | *Vrata* su otvorena. | Die Tür ist offen. | Gibt es nur in der Mehrzahl.
+prozor | das Fenster | nm | zu | *Prozor* je zatvoren. | Das Fenster ist geschlossen.
+ključ | der Schlüssel | nm | zu | Gdje je moj *ključ*? | Wo ist mein Schlüssel?
+voda | das Wasser | nf | es | *Voda* je hladna. | Das Wasser ist kalt.
+kava | der Kaffee | nf | es | *Kava* je gotova. | Der Kaffee ist fertig. | „Idemo na kavu“ heißt oft einfach: Lass uns treffen und reden.
+čaj | der Tee | nm | es | *Čaj* je još vruć. | Der Tee ist noch heiß.
+pivo | das Bier | nn | es | Hladno *pivo*, molim. | Ein kaltes Bier, bitte.
+vino | der Wein | nn | es | Ovo *vino* je iz Istre. | Dieser Wein ist aus Istrien.
+kruh | das Brot | nm | es | *Kruh* je svjež. | Das Brot ist frisch. | In Serbien: „hleb“, in Bosnien oft „hljeb“.
+mlijeko | die Milch | nn | es | *Mlijeko* je u hladnjaku. | Die Milch ist im Kühlschrank.
+sir | der Käse | nm | es | Paški *sir* je vrlo poznat. | Der Käse von der Insel Pag ist sehr bekannt.
+meso | das Fleisch | nn | es | Ne jedem *meso*. | Ich esse kein Fleisch.
+riba | der Fisch | nf | es | *Riba* je danas svježa. | Der Fisch ist heute frisch.
+jaje | das Ei | nn | es | Za doručak jedem *jaje*. | Zum Frühstück esse ich ein Ei. | Mehrzahl: jaja.
+voće | das Obst | nn | es | *Voće* je zdravo. | Obst ist gesund.
+povrće | das Gemüse | nn | es | Svježe *povrće* kupujem na tržnici. | Frisches Gemüse kaufe ich auf dem Markt.
+jabuka | der Apfel | nf | es | Ova *jabuka* je slatka. | Dieser Apfel ist süß.
+sladoled | das Eis (zum Essen) | nm | es | Želim *sladoled* od čokolade. | Ich möchte Schokoladeneis. | Gefrorenes Wasser heißt „led“. ;; ~Eis, Speiseeis
+doručak | das Frühstück | nm | es | *Doručak* je u osam. | Das Frühstück ist um acht.
+ručak | das Mittagessen | nm | es | *Ručak* je spreman. | Das Mittagessen ist fertig.
+večera | das Abendessen | nf | es | *Večera* je u sedam. | Das Abendessen ist um sieben.
+račun | die Rechnung | nm | es | *Račun*, molim! | Die Rechnung, bitte!
+grad | die Stadt | nm | re | Dubrovnik je lijep *grad*. | Dubrovnik ist eine schöne Stadt. | Mehrzahl: gradovi.
+more | das Meer | nn | na | *More* je danas mirno. | Das Meer ist heute ruhig.
+plaža | der Strand | nf | re | *Plaža* je puna ljudi. | Der Strand ist voller Menschen.
+ulica | die Straße | nf | re | Ova *ulica* je duga. | Diese Straße ist lang. | „Cesta“ ist eher die Landstraße.
+trgovina | das Geschäft, der Laden | nf | al | *Trgovina* je zatvorena. | Das Geschäft ist geschlossen. | „Dućan“ hört man auch oft. ;; =dućan
+škola | die Schule | nf | ar | *Škola* počinje u rujnu. | Die Schule beginnt im September.
+posao | die Arbeit, der Job | nm | ar | Imam novi *posao*. | Ich habe einen neuen Job. | Genitiv: posla.
+novac | das Geld | nm | ar | Nemam *novac* sa sobom. | Ich habe kein Geld dabei. | Genitiv: novca.
+auto | das Auto | nm | re | Moj *auto* je crven. | Mein Auto ist rot. | Männlich, obwohl es auf -o endet.
+autobus | der Bus | nm | re | *Autobus* kasni deset minuta. | Der Bus hat zehn Minuten Verspätung.
+vlak | der Zug | nm | re | *Vlak* za Zagreb polazi u šest. | Der Zug nach Zagreb fährt um sechs ab. | In Serbien und Bosnien: „voz“.
+karta | die Fahrkarte, die Karte | nf | re | Koliko košta *karta*? | Wie viel kostet die Fahrkarte? | ~Ticket
+pas | der Hund | nm | na | Naš *pas* je star. | Unser Hund ist alt. | Genitiv: psa. Mehrzahl: psi.
+mačka | die Katze | nf | na | *Mačka* spava na kauču. | Die Katze schläft auf dem Sofa.
+sunce | die Sonne | nn | na | *Sunce* sja. | Die Sonne scheint.
+kiša | der Regen | nf | na | Pada *kiša*. | Es regnet. | Wörtlich: „Regen fällt“.
+knjiga | das Buch | nf | re | Ova *knjiga* je zanimljiva. | Dieses Buch ist interessant.
+mobitel | das Handy | nm | al | Gdje je moj *mobitel*? | Wo ist mein Handy? | In Bosnien und Serbien: „mobilni“ oder „telefon“.
+dobar | gut (Adjektiv) | aj | gr | Ovo je *dobar* film. | Das ist ein guter Film. | Weiblich dobra, sächlich dobro. Steigerung: bolji.
+loš | schlecht | aj | gr | Imam *loš* dan. | Ich habe einen schlechten Tag.
+velik | groß | aj | gr | Zagreb je *velik* grad. | Zagreb ist eine große Stadt. | Weiblich: velika. ;; =veliki
+malen | klein | aj | gr | Naš stan je *malen*. | Unsere Wohnung ist klein. | Weiblich: mala. ;; =mali
+nov | neu | aj | gr | Imam *nov* bicikl. | Ich habe ein neues Fahrrad. | Weiblich: nova. ;; =novi
+star | alt | aj | gr | Ovaj most je *star*. | Diese Brücke ist alt. | Weiblich: stara. ;; =stari
+lijep | schön | aj | gr | Split je *lijep*. | Split ist schön. | Weiblich: lijepa.
+hladan | kalt | aj | na | Čaj je *hladan*. | Der Tee ist kalt. | Weiblich: hladna.
+topao | warm | aj | na | Dan je *topao*. | Der Tag ist warm. | Weiblich: topla.
+skup | teuer | aj | ar | Ovaj hotel je *skup*. | Dieses Hotel ist teuer. | Weiblich: skupa.
+jeftin | billig, günstig | aj | ar | Autobus je *jeftin*. | Der Bus ist billig. | Weiblich: jeftina.
+umoran | müde | aj | me | Danas sam *umoran*. | Heute bin ich müde. | Eine Frau sagt: „umorna sam“.
+gladan | hungrig | aj | es | Jako sam *gladan*. | Ich bin sehr hungrig. | Eine Frau sagt: „gladna sam“.
+žedan | durstig | aj | es | *Žedan* sam, trebam vodu. | Ich bin durstig, ich brauche Wasser. | Eine Frau sagt: „žedna sam“.
+crven | rot | aj | gr | Kupujem *crven* auto. | Ich kaufe ein rotes Auto.
+plav | blau | aj | gr | More je danas jako *plavo*. | Das Meer ist heute sehr blau. | Weiblich plava, sächlich plavo. „Plava kosa“ heißt „blondes Haar“.

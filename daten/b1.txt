@@ -1,0 +1,151 @@
+zapravo | eigentlich, tatsächlich | av | gr | *Zapravo* nemam plan. | Eigentlich habe ich keinen Plan. | ~in Wirklichkeit
+naprotiv | im Gegenteil | av | gr | Nije dosadno, *naprotiv*! | Es ist nicht langweilig, im Gegenteil!
+uglavnom | meistens, hauptsächlich | av | gr | *Uglavnom* radim od kuće. | Ich arbeite meistens von zu Hause.
+otprilike | ungefähr | av | gr | Traje *otprilike* sat vremena. | Es dauert ungefähr eine Stunde. | ~etwa, circa
+barem | wenigstens, mindestens | av | gr | Nazovi me *barem* jednom. | Ruf mich wenigstens einmal an. | ~zumindest
+čak | sogar | av | gr | *Čak* i djeca to znaju. | Sogar Kinder wissen das. | Oft zusammen mit „i“; „nicht einmal“ heißt „čak ni“ oder „ni“.
+skoro | fast, beinahe | av | gr | *Skoro* sam pao. | Ich bin fast gefallen. | Gleichbedeutend: „gotovo“. ;; =gotovo
+dosta | genug, ziemlich | av | gr | *Dosta* mi je svega! | Ich habe genug von allem! | ~ziemlich viel
+previše | zu viel, zu sehr | av | gr | *Previše* radiš. | Du arbeitest zu viel. | Mit Genitiv: „previše posla“.
+iznenada | plötzlich | av | zz | *Iznenada* je počela oluja. | Plötzlich begann ein Sturm. | ~auf einmal
+napokon | endlich | av | zz | *Napokon* petak! | Endlich Freitag! | Gleichbedeutend: „konačno“. ;; =konačno
+nedavno | vor Kurzem, neulich | av | zz | *Nedavno* sam se preselila. | Vor Kurzem bin ich umgezogen. | ~kürzlich
+uskoro | bald | av | zz | *Uskoro* dolazi ljeto. | Bald kommt der Sommer.
+stalno | ständig | av | zz | *Stalno* gubim ključeve. | Ich verliere ständig die Schlüssel. | ~dauernd
+odjednom | auf einmal | av | zz | *Odjednom* je nestalo struje. | Auf einmal fiel der Strom aus. | ~plötzlich
+zajedno | zusammen | av | me | *Zajedno* smo jači. | Zusammen sind wir stärker. | ~gemeinsam
+posebno | besonders | av | gr | *Posebno* volim jesen. | Besonders mag ich den Herbst.
+iako | obwohl | w | gr | *Iako* pada kiša, idemo van. | Obwohl es regnet, gehen wir raus. | Gleichbedeutend: „premda“. ;; =premda
+zato | deshalb, darum | w | gr | Bolestan sam, *zato* ne dolazim. | Ich bin krank, deshalb komme ich nicht. | ~daher
+dok | während, solange | w | zz | *Dok* kuham, slušam radio. | Während ich koche, höre ich Radio. | „Dok ne“ heißt „bis“: Čekam dok ne dođeš.
+čim | sobald | w | zz | Javit ću se *čim* stignem. | Ich melde mich, sobald ich ankomme.
+niti … niti | weder … noch | w | gr | *Niti* pije niti puši. | Er trinkt weder, noch raucht er. | Gleichbedeutend: „ni … ni“. ;; =ni … ni, ni ni, niti niti
+umjesto | anstatt, statt | w | gr | *Umjesto* kave pijem čaj. | Anstatt Kaffee trinke ich Tee. | Mit Genitiv.
+zbog | wegen | w | gr | Kasnimo *zbog* prometa. | Wir verspäten uns wegen des Verkehrs. | Mit Genitiv.
+unatoč | trotz | w | gr | Došli su *unatoč* kiši. | Sie kamen trotz des Regens. | Mit Dativ. Gleichbedeutend: „usprkos“. ;; =usprkos
+tijekom | während (mit Nomen) | w | zz | *Tijekom* ljeta grad je pun. | Während des Sommers ist die Stadt voll. | Mit Genitiv. ;; ~während
+prema | in Richtung, laut | w | gr | Vozimo *prema* Rijeci. | Wir fahren in Richtung Rijeka. | Mit Dativ. „Prema prognozi“ heißt „laut Vorhersage“. ;; ~nach, gemäß
+kroz | durch | w | gr | Šetamo *kroz* park. | Wir spazieren durch den Park. | Mit Akkusativ.
+protiv | gegen | w | gr | Igramo *protiv* Italije. | Wir spielen gegen Italien. | Mit Genitiv.
+čini mi se | es scheint mir | au | gr | *Čini mi se* da kasnimo. | Es scheint mir, dass wir zu spät dran sind. | ~mir scheint
+sve u svemu | alles in allem | au | gr | *Sve u svemu*, bilo je super. | Alles in allem war es super.
+nema problema | kein Problem | au | gr | Možeš doći kasnije, *nema problema*. | Du kannst später kommen, kein Problem.
+ovisi | es kommt darauf an, es hängt davon ab | au | gr | *Ovisi* o vremenu. | Es kommt auf das Wetter an. | „Ovisiti o“ + Lokativ. ;; ~kommt darauf an
+čuvaj se | pass auf dich auf | au | me | *Čuvaj se* na putu! | Pass auf dich auf der Reise auf!
+baš me briga | das ist mir ganz egal | au | me | *Baš me briga* što misle. | Es ist mir ganz egal, was sie denken. | Umgangssprachlich und etwas trotzig. ;; ~mir egal, ist mir egal
+nemam pojma | ich habe keine Ahnung | au | gr | *Nemam pojma* gdje su. | Ich habe keine Ahnung, wo sie sind. | ~keine Ahnung
+po mom mišljenju | meiner Meinung nach | au | gr | *Po mom mišljenju*, to je pogreška. | Meiner Meinung nach ist das ein Fehler.
+s jedne strane | einerseits | au | gr | *S jedne strane* želim ići, s druge ne. | Einerseits will ich gehen, andererseits nicht. | „Andererseits“ heißt „s druge strane“.
+iskustvo | die Erfahrung | nn | ar | Imam *iskustvo* u prodaji. | Ich habe Erfahrung im Verkauf.
+mišljenje | die Meinung | nn | ge | Zanima me tvoje *mišljenje*. | Mich interessiert deine Meinung.
+razlog | der Grund | nm | ge | Koji je *razlog*? | Was ist der Grund?
+rješenje | die Lösung | nn | ge | Našli smo *rješenje*. | Wir haben eine Lösung gefunden.
+razlika | der Unterschied | nf | ge | Postoji velika *razlika*. | Es gibt einen großen Unterschied.
+mogućnost | die Möglichkeit | nf | ge | To je jedina *mogućnost*. | Das ist die einzige Möglichkeit. | Alle Wörter auf -ost sind weiblich.
+promjena | die Veränderung | nf | ge | Treba mi *promjena*. | Ich brauche eine Veränderung. | ~Änderung, Wechsel
+odluka | die Entscheidung | nf | ge | To je bila dobra *odluka*. | Das war eine gute Entscheidung.
+uspjeh | der Erfolg | nm | ar | Koncert je bio velik *uspjeh*. | Das Konzert war ein großer Erfolg.
+pogreška | der Fehler | nf | ar | To je moja *pogreška*. | Das ist mein Fehler. | Gleichbedeutend: „greška“. ;; =greška
+cilj | das Ziel | nm | ar | Moj *cilj* je razina B2. | Mein Ziel ist das Niveau B2.
+savjet | der Rat, der Ratschlag | nm | me | Trebam tvoj *savjet*. | Ich brauche deinen Rat. | ~Tipp
+osjećaj | das Gefühl | nm | me | Imam dobar *osjećaj*. | Ich habe ein gutes Gefühl.
+ljubav | die Liebe | nf | me | *Ljubav* je slijepa. | Liebe ist blind. | Weiblich, obwohl es nicht auf -a endet.
+sreća | das Glück | nf | me | Imali smo *sreću*. | Wir hatten Glück. | „Sretno!“ heißt „Viel Glück!“
+strah | die Angst | nm | me | *Strah* me je visine. | Ich habe Höhenangst. | „Strah me je“ heißt „ich habe Angst“ (+ Genitiv). ;; ~Furcht
+nada | die Hoffnung | nf | me | *Nada* umire posljednja. | Die Hoffnung stirbt zuletzt.
+briga | die Sorge | nf | me | Bez *brige*! | Keine Sorge!
+odnos | die Beziehung, das Verhältnis | nm | me | Imamo dobar *odnos*. | Wir haben ein gutes Verhältnis.
+svađa | der Streit | nf | me | Bila je to glupa *svađa*. | Das war ein dummer Streit.
+svadba | die Hochzeit | nf | me | *Svadba* je trajala do jutra. | Die Hochzeit dauerte bis zum Morgen. | Die Trauung heißt „vjenčanje“. ;; =vjenčanje
+par | das Paar | nm | me | Oni su lijep *par*. | Sie sind ein schönes Paar. | „Par dana“ heißt „ein paar Tage“.
+rođak | der Verwandte, der Cousin | nm | me | Moj *rođak* živi u Kanadi. | Mein Cousin lebt in Kanada. | Weiblich: rođakinja.
+unuk | der Enkel | nm | me | Njezin *unuk* ima šest godina. | Ihr Enkel ist sechs Jahre alt. | Weiblich: unuka.
+poznanik | der Bekannte | nm | me | On je samo *poznanik*. | Er ist nur ein Bekannter.
+zaposlenik | der Mitarbeiter, der Angestellte | nm | ar | Svaki *zaposlenik* ima karticu. | Jeder Mitarbeiter hat eine Karte. | Weiblich: zaposlenica.
+tvrtka | die Firma | nf | ar | *Tvrtka* ima sto zaposlenih. | Die Firma hat hundert Beschäftigte. | In Bosnien und Serbien: „firma“ oder „preduzeće“. ;; ~Unternehmen
+ured | das Büro | nm | ar | Moj *ured* je na trećem katu. | Mein Büro ist im dritten Stock.
+sastanak | die Besprechung, das Treffen | nm | ar | *Sastanak* je u deset. | Die Besprechung ist um zehn. | ~Meeting, Termin
+plaća | das Gehalt | nf | ar | *Plaća* dolazi petnaestog. | Das Gehalt kommt am Fünfzehnten. | In Bosnien und Serbien: „plata“. ;; ~Lohn
+životopis | der Lebenslauf | nm | ar | Pošaljite nam *životopis*. | Schicken Sie uns Ihren Lebenslauf.
+prijava | die Anmeldung, die Bewerbung | nf | ar | *Prijava* je besplatna. | Die Anmeldung ist kostenlos.
+obrazac | das Formular | nm | ar | Ispunite ovaj *obrazac*. | Füllen Sie dieses Formular aus.
+potpis | die Unterschrift | nm | ar | Nedostaje vaš *potpis*. | Ihre Unterschrift fehlt.
+porez | die Steuer | nm | ar | *Porez* je uključen u cijenu. | Die Steuer ist im Preis enthalten.
+cijena | der Preis | nf | ar | *Cijena* je previsoka. | Der Preis ist zu hoch.
+popust | der Rabatt | nm | ar | Ima li *popusta*? | Gibt es Rabatt? | ~Ermäßigung, Nachlass
+sveučilište | die Universität | nn | ar | *Sveučilište* u Zagrebu je staro. | Die Universität in Zagreb ist alt. | Die einzelne Fakultät heißt „fakultet“.
+ispit | die Prüfung | nm | ar | Sutra imam *ispit*. | Morgen habe ich eine Prüfung.
+znanje | das Wissen, die Kenntnisse | nn | ar | *Znanje* je moć. | Wissen ist Macht.
+rječnik | das Wörterbuch | nm | ar | Trebam dobar *rječnik*. | Ich brauche ein gutes Wörterbuch.
+vijest | die Nachricht | nf | ge | Imam dobru *vijest*. | Ich habe eine gute Nachricht. | „Vijesti“ sind die Nachrichten im Fernsehen. Eine Handynachricht heißt „poruka“.
+novine | die Zeitung | np | ge | Djed čita *novine*. | Opa liest Zeitung. | Gibt es nur in der Mehrzahl.
+društvo | die Gesellschaft, die Clique | nn | ge | Volim dobro *društvo*. | Ich mag gute Gesellschaft.
+država | der Staat | nf | ge | Hrvatska je članica EU-a i mala *država*. | Kroatien ist EU-Mitglied und ein kleiner Staat.
+zakon | das Gesetz | nm | ge | Novi *zakon* vrijedi od siječnja. | Das neue Gesetz gilt ab Januar.
+policija | die Polizei | nf | ge | Zovite *policiju*! | Rufen Sie die Polizei! | Notruf: 112.
+nesreća | der Unfall, das Unglück | nf | ge | Na autocesti je bila *nesreća*. | Auf der Autobahn gab es einen Unfall.
+okoliš | die Umwelt | nm | na | Moramo čuvati *okoliš*. | Wir müssen die Umwelt schützen.
+priroda | die Natur | nf | na | *Priroda* u Lici je prekrasna. | Die Natur in der Lika ist wunderschön.
+životinja | das Tier | nf | na | Medvjed je velika *životinja*. | Der Bär ist ein großes Tier.
+ptica | der Vogel | nf | na | *Ptica* pjeva na krovu. | Der Vogel singt auf dem Dach.
+konj | das Pferd | nm | na | Bijeli *konj* trči poljem. | Das weiße Pferd läuft über das Feld.
+oluja | der Sturm, das Gewitter | nf | na | Dolazi *oluja*. | Ein Sturm kommt.
+magla | der Nebel | nf | na | Gusta *magla* je nad gradom. | Dichter Nebel liegt über der Stadt.
+obala | die Küste, das Ufer | nf | na | Hrvatska *obala* je duga. | Die kroatische Küste ist lang.
+zvijezda | der Stern | nf | na | Vidiš li onu *zvijezdu*? | Siehst du jenen Stern? | Auch für Stars: „filmska zvijezda“.
+zrak | die Luft | nm | na | *Zrak* je svjež. | Die Luft ist frisch. | In Bosnien auch „vazduh“.
+stubište | das Treppenhaus | nn | zu | *Stubište* je mračno. | Das Treppenhaus ist dunkel. | Die Treppe: „stube“ oder „stepenice“.
+kat | das Stockwerk, die Etage | nm | zu | Živim na petom *katu*. | Ich wohne im fünften Stock. | ~Stock
+strop | die Zimmerdecke | nm | zu | *Strop* je visok. | Die Decke ist hoch. | In Bosnien und Serbien: „plafon“. ;; ~Decke
+zid | die Wand, die Mauer | nm | zu | *Zid* je bijel. | Die Wand ist weiß.
+pod | der Fußboden | nm | zu | *Pod* je mokar, pazi! | Der Boden ist nass, pass auf! | Als Präposition heißt „pod“ „unter“. ;; ~Boden
+grijanje | die Heizung | nn | zu | *Grijanje* ne radi. | Die Heizung funktioniert nicht.
+struja | der Strom | nf | zu | Nema *struje*. | Es gibt keinen Strom.
+smeće | der Müll | nn | zu | Iznesi *smeće*, molim te. | Bring bitte den Müll raus. | ~Abfall
+najam | die Miete | nm | zu | *Najam* je sve skuplji. | Die Miete wird immer teurer. | Umgangssprachlich „stanarina“. ;; =stanarina
+namještaj | die Möbel | nm | zu | *Namještaj* je uključen. | Die Möbel sind inbegriffen. | Auf Kroatisch Einzahl.
+okus | der Geschmack | nm | es | Juha ima čudan *okus*. | Die Suppe hat einen seltsamen Geschmack. | In Serbien: „ukus“.
+recept | das Rezept | nm | es | To je bakin *recept*. | Das ist Omas Rezept. | Auch das Rezept vom Arzt.
+papar | der Pfeffer | nm | es | Dodaj malo *papra*. | Gib etwas Pfeffer dazu. | In Bosnien und Serbien: „biber“.
+češnjak | der Knoblauch | nm | es | *Češnjak* je jak. | Der Knoblauch ist scharf. | In Bosnien und Serbien: „bijeli luk“.
+maslina | die Olive | nf | es | Crna *maslina* je gorka. | Die schwarze Olive ist bitter.
+breskva | der Pfirsich | nf | es | Ova *breskva* je sočna. | Dieser Pfirsich ist saftig.
+grožđe | die Weintrauben | nn | es | *Grožđe* je zrelo. | Die Trauben sind reif. | Auf Kroatisch Einzahl. ;; ~Trauben
+srce | das Herz | nn | kö | Ima dobro *srce*. | Er hat ein gutes Herz.
+koža | die Haut, das Leder | nf | kö | Moja *koža* je osjetljiva. | Meine Haut ist empfindlich.
+krv | das Blut | nf | kö | Moram dati *krv*. | Ich muss Blut abgeben. | Weiblich, obwohl es nicht auf -a endet.
+koljeno | das Knie | nn | kö | Boli me *koljeno*. | Mir tut das Knie weh.
+rame | die Schulter | nn | kö | Lijevo *rame* me boli. | Die linke Schulter tut mir weh. | Genitiv: ramena.
+grlo | der Hals, die Kehle | nn | kö | Boli me *grlo*. | Ich habe Halsschmerzen. | Der Hals von außen heißt „vrat“.
+temperatura | die Temperatur, das Fieber | nf | kö | Dijete ima *temperaturu*. | Das Kind hat Fieber.
+bolest | die Krankheit | nf | kö | To je ozbiljna *bolest*. | Das ist eine ernste Krankheit.
+zdravlje | die Gesundheit | nn | kö | *Zdravlje* je najvažnije. | Gesundheit ist das Wichtigste.
+iznenađenje | die Überraschung | nn | me | Kakvo *iznenađenje*! | Was für eine Überraschung!
+putovanje | die Reise | nn | re | *Putovanje* je bilo naporno. | Die Reise war anstrengend.
+izlet | der Ausflug | nm | re | Idemo na *izlet* na Plitvice. | Wir machen einen Ausflug nach Plitvice.
+zalazak sunca | der Sonnenuntergang | nm | re | Zadar ima najljepši *zalazak sunca*. | Zadar hat den schönsten Sonnenuntergang.
+gužva | das Gedränge, der Stau | nf | re | Na cesti je velika *gužva*. | Auf der Straße ist viel los. | Für jede Art von Trubel, im Verkehr oder am Strand.
+benzinska postaja | die Tankstelle | nf | re | Gdje je *benzinska postaja*? | Wo ist die Tankstelle? | Im Alltag kurz „benzinska“ oder „pumpa“. ;; =benzinska, pumpa
+granica | die Grenze | nf | re | Na *granici* nema gužve. | An der Grenze ist kein Stau.
+običaj | der Brauch, die Gewohnheit | nm | ge | To je stari *običaj*. | Das ist ein alter Brauch.
+ponosan | stolz | aj | me | *Ponosan* sam na tebe. | Ich bin stolz auf dich. | „Ponosan na“ + Akkusativ. Weiblich: ponosna.
+zabrinut | besorgt | aj | me | Otac je *zabrinut*. | Der Vater ist besorgt. | Weiblich: zabrinuta.
+ljut | wütend, scharf | aj | me | Zašto si *ljut* na mene? | Warum bist du wütend auf mich? | Beim Essen heißt „ljut“ „scharf“. ;; ~böse, sauer
+dosadan | langweilig, nervig | aj | me | Film je bio *dosadan*. | Der Film war langweilig. | Weiblich: dosadna.
+zanimljiv | interessant | aj | re | Muzej je *zanimljiv*. | Das Museum ist interessant. | Weiblich: zanimljiva.
+ljubazan | freundlich, höflich | aj | me | Recepcionar je *ljubazan*. | Der Rezeptionist ist freundlich. | Weiblich: ljubazna. ;; ~nett
+pametan | klug, schlau | aj | me | Tvoj sin je *pametan*. | Dein Sohn ist klug. | Weiblich: pametna. ;; ~intelligent
+glup | dumm | aj | me | To je *glup* izgovor. | Das ist eine dumme Ausrede. | Weiblich: glupa.
+lijen | faul | aj | me | Nedjeljom sam *lijen*. | Sonntags bin ich faul. | Weiblich: lijena.
+vrijedan | fleißig, wertvoll | aj | me | Marko je *vrijedan* radnik. | Marko ist ein fleißiger Arbeiter. | Weiblich: vrijedna.
+strpljiv | geduldig | aj | me | Budi *strpljiv*! | Sei geduldig! | Weiblich: strpljiva.
+opasan | gefährlich | aj | gr | Ovaj zavoj je *opasan*. | Diese Kurve ist gefährlich. | Weiblich: opasna.
+siguran | sicher | aj | gr | Nisam *siguran*. | Ich bin nicht sicher. | Weiblich: sigurna.
+jak | stark | aj | gr | Vjetar je *jak*. | Der Wind ist stark. | Weiblich: jaka. Steigerung: jači.
+slab | schwach | aj | gr | Signal je *slab*. | Das Signal ist schwach. | Weiblich: slaba.
+širok | breit, weit | aj | gr | Put je *širok*. | Der Weg ist breit. | Weiblich: široka. Steigerung: širi.
+uzak | eng, schmal | aj | gr | Prolaz je *uzak*. | Der Durchgang ist eng. | Weiblich: uska. Steigerung: uži.
+prazan | leer | aj | gr | Spremnik je *prazan*. | Der Tank ist leer. | Weiblich: prazna.
+pun | voll | aj | gr | Autobus je *pun*. | Der Bus ist voll. | Weiblich: puna. Mit Genitiv: „pun ljudi“.
+sličan | ähnlich | aj | gr | Imam *sličan* problem. | Ich habe ein ähnliches Problem. | Mit Dativ: „sličan ocu“. Weiblich: slična.
+različit | verschieden, unterschiedlich | aj | gr | Naš ukus je *različit*. | Unser Geschmack ist verschieden. | Weiblich: različita.

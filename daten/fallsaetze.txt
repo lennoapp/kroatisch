@@ -1,0 +1,95 @@
+more|N|s|*More* je danas mirno.|Das Meer ist heute ruhig.|Subjekt: Wer oder was ist ruhig?
+sestra|N|s|Moja *sestra* živi u Beču.|Meine Schwester lebt in Wien.|Subjekt: Wer lebt dort?
+vlak|N|s|*Vlak* kasni.|Der Zug hat Verspätung.|Subjekt: Was hat Verspätung?
+grad|N|p|Ovi *gradovi* su stari.|Diese Städte sind alt.|Subjekt in der Mehrzahl
+prijatelj|N|p|Naši *prijatelji* dolaze večeras.|Unsere Freunde kommen heute Abend.|Subjekt in der Mehrzahl
+dijete|N|p|*Djeca* spavaju.|Die Kinder schlafen.|Subjekt; dijete hat die besondere Mehrzahl djeca
+čovjek|N|p|Ti *ljudi* su ljubazni.|Diese Leute sind freundlich.|Subjekt; čovjek hat die Mehrzahl ljudi
+oko|N|p|Tvoje *oči* su plave.|Deine Augen sind blau.|Subjekt; oko hat die Mehrzahl oči
+voda|G|s|Molim čašu *vode*.|Ein Glas Wasser, bitte.|Menge: ein Glas (von) Wasser
+kuća|G|s|Auto je ispred *kuće*.|Das Auto steht vor dem Haus.|ispred + Genitiv
+škola|G|s|Vraćam se iz *škole*.|Ich komme aus der Schule zurück.|iz + Genitiv
+more|G|s|Stan je blizu *mora*.|Die Wohnung ist in der Nähe des Meeres.|blizu + Genitiv
+brat|G|s|Ovo je auto mog *brata*.|Das ist das Auto meines Bruders.|Besitz: wessen Auto?
+pas|G|s|Bojim se *psa*.|Ich habe Angst vor dem Hund.|bojati se + Genitiv
+grad|G|s|Do *grada* ima deset kilometara.|Bis zur Stadt sind es zehn Kilometer.|do + Genitiv
+liječnik|G|s|Bila sam kod *liječnika*.|Ich war beim Arzt.|kod + Genitiv
+posao|G|s|Imam puno *posla*.|Ich habe viel Arbeit.|puno + Genitiv
+dan|G|s|Čekamo već dva *dana*.|Wir warten schon zwei Tage.|Nach 2, 3 und 4 steht der Genitiv Singular
+pivo|G|s|Tri *piva*, molim.|Drei Bier, bitte.|Nach 2, 3 und 4 steht der Genitiv Singular
+sestra|G|s|Imam dvije *sestre*.|Ich habe zwei Schwestern.|Nach 2, 3 und 4 steht der Genitiv Singular
+dan|G|p|Ostajemo sedam *dana*.|Wir bleiben sieben Tage.|Ab 5 steht der Genitiv Plural
+knjiga|G|p|Imam pet *knjiga*.|Ich habe fünf Bücher.|Ab 5 steht der Genitiv Plural
+čovjek|G|p|Na trgu je puno *ljudi*.|Auf dem Platz sind viele Leute.|puno + Genitiv Plural
+otok|G|p|Hrvatska ima više od tisuću *otoka*.|Kroatien hat mehr als tausend Inseln.|Zahl + Genitiv Plural
+grad|G|p|To je jedan od najljepših *gradova*.|Das ist eine der schönsten Städte.|od + Genitiv
+dijete|G|p|Imaju troje *djece*.|Sie haben drei Kinder.|troje + Genitiv; „troje“ nimmt man bei Kindern
+gost|G|p|Večeras imamo deset *gostiju*.|Heute Abend haben wir zehn Gäste.|Ab 5 steht der Genitiv Plural
+majka|D|s|Kupila sam dar *majci*.|Ich habe der Mutter ein Geschenk gekauft.|Empfänger: wem?
+prijatelj|D|s|Pišem *prijatelju*.|Ich schreibe einem Freund.|Empfänger: wem?
+brat|D|s|Pomažem *bratu*.|Ich helfe dem Bruder.|pomagati + Dativ
+susjed|D|s|Vrati ključ *susjedu*.|Gib dem Nachbarn den Schlüssel zurück.|Empfänger: wem?
+dijete|D|s|Čitam priču *djetetu*.|Ich lese dem Kind eine Geschichte vor.|Empfänger: wem?
+baka|D|s|Idemo *baki* na ručak.|Wir gehen zu Oma zum Mittagessen.|Ziel bei Personen: zu wem?
+more|D|s|Vozimo prema *moru*.|Wir fahren Richtung Meer.|prema + Dativ
+kuća|D|s|Umorna sam, idem *kući*.|Ich bin müde, ich gehe nach Hause.|Richtung: „kući“ heißt „nach Hause“
+gost|D|p|Konobar nosi vino *gostima*.|Der Kellner bringt den Gästen Wein.|Empfänger: wem?
+prijatelj|D|p|Šaljem slike *prijateljima*.|Ich schicke den Freunden Bilder.|Empfänger: wem?
+životinja|D|p|Treba pomoći *životinjama*.|Man muss den Tieren helfen.|pomoći + Dativ
+dijete|D|p|Dala je sladoled *djeci*.|Sie hat den Kindern Eis gegeben.|Empfänger: wem?
+kava|A|s|Pijem *kavu*.|Ich trinke Kaffee.|Objekt: was trinke ich?
+knjiga|A|s|Čitam dobru *knjigu*.|Ich lese ein gutes Buch.|Objekt: was lese ich?
+brat|A|s|Imam jednog *brata*.|Ich habe einen Bruder.|Objekt; männlich und belebt, deshalb -a
+grad|A|s|Volim ovaj *grad*.|Ich liebe diese Stadt.|Objekt; männlich und unbelebt, deshalb wie der Nominativ
+pas|A|s|Vidiš li onog *psa*?|Siehst du jenen Hund?|Objekt; männlich und belebt, deshalb -a
+plaža|A|s|Idemo na *plažu*.|Wir gehen an den Strand.|Wohin? na + Akkusativ
+škola|A|s|Dijete ide u *školu*.|Das Kind geht in die Schule.|Wohin? u + Akkusativ
+more|A|s|Ljeti putujemo na *more*.|Im Sommer fahren wir ans Meer.|Wohin? na + Akkusativ
+autobus|A|s|Čekam *autobus*.|Ich warte auf den Bus.|čekati + Akkusativ, ohne Präposition
+soba|A|s|Tražim *sobu* za dvije noći.|Ich suche ein Zimmer für zwei Nächte.|Objekt: was suche ich?
+dijete|A|s|Ovo je dar za *dijete*.|Das ist ein Geschenk für das Kind.|za + Akkusativ
+liječnik|A|s|Zovite *liječnika*!|Rufen Sie einen Arzt!|Objekt; männlich und belebt, deshalb -a
+prijatelj|A|p|Pozvali smo *prijatelje*.|Wir haben Freunde eingeladen.|Objekt in der Mehrzahl
+jabuka|A|p|Kupi *jabuke* na tržnici.|Kauf Äpfel auf dem Markt.|Objekt in der Mehrzahl
+ključ|A|p|Izgubio sam *ključeve*.|Ich habe die Schlüssel verloren.|Objekt in der Mehrzahl
+čovjek|A|p|Poznajem te *ljude*.|Ich kenne diese Leute.|Objekt; Mehrzahl von čovjek
+prozor|A|p|Zatvori *prozore*, pada kiša.|Mach die Fenster zu, es regnet.|Objekt in der Mehrzahl
+konobar|V|s|*Konobaru*, račun molim!|Herr Ober, die Rechnung bitte!|Anrede
+majka|V|s|Draga *majko*, kako si?|Liebe Mutter, wie geht es dir?|Anrede
+prijatelj|V|s|Dragi *prijatelju*, hvala ti.|Lieber Freund, danke dir.|Anrede
+brat|V|s|Gdje si, *brate*?|Wo bist du, Bruder?|Anrede, auch locker unter Freunden
+čovjek|V|s|*Čovječe*, što radiš?|Mensch, was machst du?|Anrede und Ausruf
+sin|V|s|Dođi ovamo, *sine*.|Komm her, mein Sohn.|Anrede
+učitelj|V|s|*Učitelju*, imam pitanje.|Herr Lehrer, ich habe eine Frage.|Anrede
+ljubav|V|s|Dobro jutro, *ljubavi*!|Guten Morgen, Liebling!|Anrede; sehr häufig bei Paaren
+čovjek|V|p|*Ljudi*, slušajte!|Leute, hört zu!|Anrede
+dijete|V|p|*Djeco*, večera je gotova!|Kinder, das Essen ist fertig!|Anrede
+grad|L|s|Živim u velikom *gradu*.|Ich lebe in einer großen Stadt.|Wo? u + Lokativ
+plaža|L|s|Ležimo na *plaži*.|Wir liegen am Strand.|Wo? na + Lokativ
+škola|L|s|Djeca su u *školi*.|Die Kinder sind in der Schule.|Wo? u + Lokativ
+stol|L|s|Ključ je na *stolu*.|Der Schlüssel liegt auf dem Tisch.|Wo? na + Lokativ
+more|L|s|Bili smo tjedan dana na *moru*.|Wir waren eine Woche am Meer.|Wo? na + Lokativ
+otok|L|s|Na *otoku* nema auta.|Auf der Insel gibt es keine Autos.|Wo? na + Lokativ
+knjiga|L|s|Piše u *knjizi*.|Es steht im Buch.|Wo? u + Lokativ; g wird zu z
+posao|L|s|Još sam na *poslu*.|Ich bin noch bei der Arbeit.|Wo? na + Lokativ
+ruka|L|s|Drži mobitel u *ruci*.|Er hält das Handy in der Hand.|Wo? u + Lokativ; k wird zu c
+brat|L|s|Pričamo o tvom *bratu*.|Wir reden über deinen Bruder.|o + Lokativ
+noć|L|s|Šetamo po *noći*.|Wir spazieren bei Nacht.|po + Lokativ
+crkva|L|s|Vjenčali su se u staroj *crkvi*.|Sie haben in der alten Kirche geheiratet.|Wo? u + Lokativ
+otok|L|p|Na *otocima* je ljeti vruće.|Auf den Inseln ist es im Sommer heiß.|Wo? na + Lokativ; k wird zu c
+ulica|L|p|Na *ulicama* je gužva.|Auf den Straßen ist viel los.|Wo? na + Lokativ
+životinja|L|p|Film govori o *životinjama*.|Der Film handelt von Tieren.|o + Lokativ
+autobus|I|s|Putujem *autobusom*.|Ich reise mit dem Bus.|Verkehrsmittel: ohne „s“
+vlak|I|s|Idemo *vlakom* u Rijeku.|Wir fahren mit dem Zug nach Rijeka.|Verkehrsmittel: ohne „s“
+prijatelj|I|s|Idem u kino s *prijateljem*.|Ich gehe mit einem Freund ins Kino.|Begleitung: s + Instrumental
+sestra|I|s|Živim sa *sestrom*.|Ich wohne mit meiner Schwester zusammen.|Begleitung: sa + Instrumental
+muž|I|s|Došla je s *mužem*.|Sie ist mit ihrem Mann gekommen.|Begleitung; nach ž steht -em
+brod|I|s|Na Vis se ide *brodom*.|Nach Vis fährt man mit dem Schiff.|Verkehrsmittel: ohne „s“
+kuća|I|s|Pas leži pred *kućom*.|Der Hund liegt vor dem Haus.|Wo? pred + Instrumental
+stol|I|s|Mačka spava pod *stolom*.|Die Katze schläft unter dem Tisch.|Wo? pod + Instrumental
+more|I|s|Sunce zalazi nad *morem*.|Die Sonne geht über dem Meer unter.|Wo? nad + Instrumental
+posao|I|s|Zadovoljna sam *poslom*.|Ich bin mit der Arbeit zufrieden.|zadovoljan + Instrumental
+prijatelj|I|p|Večeras izlazimo s *prijateljima*.|Heute Abend gehen wir mit Freunden aus.|Begleitung: s + Instrumental
+dijete|I|p|Igram se s *djecom*.|Ich spiele mit den Kindern.|Begleitung; „djeca“ hat im Instrumental „djecom“
+ruka|I|p|Jede *rukama*.|Er isst mit den Händen.|Werkzeug: ohne „s“
+susjed|I|p|Slažemo se sa *susjedima*.|Wir verstehen uns gut mit den Nachbarn.|Begleitung: sa + Instrumental

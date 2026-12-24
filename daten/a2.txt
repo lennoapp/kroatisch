@@ -1,0 +1,158 @@
+naravno | natürlich, selbstverständlich | av | gr | *Naravno* da dolazim! | Natürlich komme ich!
+nema na čemu | keine Ursache, gern geschehen | au | gr | Hvala! – *Nema na čemu*. | Danke! – Keine Ursache.
+sretan put | gute Reise | au | re | *Sretan put* i javi se! | Gute Reise und melde dich!
+sretan rođendan | alles Gute zum Geburtstag | au | me | *Sretan rođendan*, Marija! | Alles Gute zum Geburtstag, Marija! | ~herzlichen Glückwunsch zum Geburtstag
+dobar tek | guten Appetit | au | es | *Dobar tek* svima! | Guten Appetit allerseits!
+žao mi je | es tut mir leid | au | me | *Žao mi je*, ne mogu doći. | Es tut mir leid, ich kann nicht kommen.
+nije važno | es ist nicht wichtig, macht nichts | au | gr | *Nije važno*, idemo dalje. | Macht nichts, weiter geht's.
+u redu | in Ordnung | au | gr | Je li sve *u redu*? | Ist alles in Ordnung? | ~okay
+boli me glava | ich habe Kopfschmerzen, mir tut der Kopf weh | au | kö | Danas *me boli glava*. | Heute habe ich Kopfschmerzen. | Wörtlich: „Mich schmerzt der Kopf.“
+sviđa mi se | es gefällt mir | au | me | *Sviđa mi se* ovaj grad. | Diese Stadt gefällt mir. | Für Personen und Dinge auf den ersten Eindruck. „Volim“ ist stärker.
+jer | weil | w | gr | Ne idem van *jer* pada kiša. | Ich gehe nicht raus, weil es regnet.
+ako | wenn, falls | w | gr | *Ako* imaš vremena, dođi. | Wenn du Zeit hast, komm. | Zeitliches „wenn“ heißt „kad“.
+nešto | etwas | w | gr | Želiš li *nešto* popiti? | Möchtest du etwas trinken?
+ništa | nichts | w | gr | *Ništa* ne čujem. | Ich höre nichts. | Mit doppelter Verneinung.
+netko | jemand | w | gr | *Netko* zvoni na vratima. | Jemand klingelt an der Tür.
+nitko | niemand | w | gr | *Nitko* nije kod kuće. | Niemand ist zu Hause. | Mit doppelter Verneinung.
+svatko | jeder | w | gr | *Svatko* griješi. | Jeder macht Fehler.
+sve | alles | w | gr | *Sve* je spremno. | Alles ist fertig.
+već | schon | av | zz | *Već* sam jeo. | Ich habe schon gegessen.
+još | noch | av | zz | Želite li *još* nešto? | Möchten Sie noch etwas?
+samo | nur | av | gr | *Samo* gledam, hvala. | Ich schaue nur, danke.
+također | ebenfalls, auch | av | gr | Ja sam *također* iz Austrije. | Ich bin ebenfalls aus Österreich.
+odmah | sofort | av | zz | Dolazim *odmah*. | Ich komme sofort. | ~gleich
+kasnije | später | av | zz | Vidimo se *kasnije*! | Wir sehen uns später!
+prije | früher, vor | av | zz | Stigli smo *prije* dva dana. | Wir sind vor zwei Tagen angekommen.
+poslije | danach, nach | av | zz | *Poslije* ručka spavam. | Nach dem Mittagessen schlafe ich. | Mit Genitiv. Gleichbedeutend: „nakon“. ;; =nakon
+rano | früh | av | zz | Ustajem *rano*. | Ich stehe früh auf.
+kasno | spät | av | zz | Već je *kasno*. | Es ist schon spät.
+lijevo | links | av | re | Skrenite *lijevo*. | Biegen Sie links ab. | Auch als „nalijevo“.
+desno | rechts | av | re | Hotel je *desno*. | Das Hotel ist rechts. | Auch als „nadesno“.
+ravno | geradeaus | av | re | Idite samo *ravno*. | Gehen Sie immer geradeaus.
+blizu | nah, in der Nähe von | av | re | Živimo *blizu* mora. | Wir leben in der Nähe des Meeres. | Mit Genitiv.
+daleko | weit | av | re | Je li plaža *daleko*? | Ist der Strand weit?
+ispred | vor (Ort) | w | gr | Čekam te *ispred* kina. | Ich warte vor dem Kino auf dich. | Mit Genitiv.
+iza | hinter | w | gr | Parkiralište je *iza* kuće. | Der Parkplatz ist hinter dem Haus. | Mit Genitiv.
+između | zwischen | w | gr | Banka je *između* pošte i škole. | Die Bank ist zwischen der Post und der Schule. | Mit Genitiv.
+pored | neben | w | gr | Sjedi *pored* mene. | Setz dich neben mich. | Mit Genitiv. Gleichbedeutend: „kraj“ und „pokraj“. ;; =kraj, pokraj
+iznad | über, oberhalb | w | gr | Slika visi *iznad* kreveta. | Das Bild hängt über dem Bett. | Mit Genitiv.
+ispod | unter, unterhalb | w | gr | Mačka je *ispod* stola. | Die Katze ist unter dem Tisch. | Mit Genitiv.
+iz | aus | w | gr | Dolazim *iz* Hamburga. | Ich komme aus Hamburg. | Mit Genitiv.
+od | von | w | gr | To je dar *od* mog brata. | Das ist ein Geschenk von meinem Bruder. | Mit Genitiv.
+do | bis, bis zu | w | gr | Trgovina radi *do* osam. | Das Geschäft hat bis acht geöffnet. | Mit Genitiv.
+kod | bei | w | gr | Večeras smo *kod* prijatelja. | Heute Abend sind wir bei Freunden. | Mit Genitiv.
+proljeće | der Frühling | nn | na | *Proljeće* je počelo. | Der Frühling hat begonnen. | ~Frühjahr
+ljeto | der Sommer | nn | na | *Ljeto* na otoku je vruće. | Der Sommer auf der Insel ist heiß. | „Im Sommer“ heißt „ljeti“.
+jesen | der Herbst | nf | na | *Jesen* je u Zagrebu lijepa. | Der Herbst ist in Zagreb schön.
+zima | der Winter | nf | na | Duga *zima* je iza nas. | Ein langer Winter liegt hinter uns. | „Im Winter“ heißt „zimi“.
+mjesec | der Monat, der Mond | nm | zz | Ostajem jedan *mjesec*. | Ich bleibe einen Monat.
+siječanj | der Januar | nm | zz | *Siječanj* je hladan. | Der Januar ist kalt. | Kroatisch hat eigene slawische Monatsnamen. ;; ~Jänner
+srpanj | der Juli | nm | zz | *Srpanj* je mjesec za more. | Der Juli ist der Monat fürs Meer.
+rujan | der September | nm | zz | *Rujan* je miran i topao. | Der September ist ruhig und warm.
+prosinac | der Dezember | nm | zz | *Prosinac* je kratak i taman. | Der Dezember ist kurz und dunkel.
+snijeg | der Schnee | nm | na | Pada *snijeg*. | Es schneit.
+vjetar | der Wind | nm | na | Danas puše jak *vjetar*. | Heute weht ein starker Wind. | Bekannte Winde: „bura“ aus Nordosten und „jugo“ aus Südosten.
+oblak | die Wolke | nm | na | Na nebu nije ni jedan *oblak*. | Am Himmel ist keine einzige Wolke.
+nebo | der Himmel | nn | na | *Nebo* je vedro. | Der Himmel ist klar.
+otok | die Insel | nm | na | Hvar je sunčan *otok*. | Hvar ist eine sonnige Insel. | In Dalmatien auch „škoj“, in Serbien „ostrvo“.
+planina | der Berg, das Gebirge | nf | na | Velebit je velika *planina*. | Der Velebit ist ein großes Gebirge.
+rijeka | der Fluss | nf | na | Sava je duga *rijeka*. | Die Save ist ein langer Fluss.
+jezero | der See | nn | na | *Jezero* je bistro. | Der See ist klar.
+šuma | der Wald | nf | na | *Šuma* je tiha. | Der Wald ist still.
+drvo | der Baum, das Holz | nn | na | Pod prozorom raste *drvo*. | Unter dem Fenster wächst ein Baum.
+cvijet | die Blume | nm | na | Ovaj *cvijet* lijepo miriše. | Diese Blume duftet schön. | ~Blüte
+glava | der Kopf | nf | kö | Udario sam se u *glavu*. | Ich habe mir den Kopf gestoßen.
+ruka | die Hand, der Arm | nf | kö | Desna *ruka* me boli. | Die rechte Hand tut mir weh. | Dativ und Lokativ: ruci. Mehrzahl: ruke.
+noga | das Bein, der Fuß | nf | kö | Slomio je *nogu*. | Er hat sich das Bein gebrochen. | Dativ und Lokativ: nozi. ;; ~Fuß
+oko | das Auge | nn | kö | Lijevo *oko* mi je crveno. | Mein linkes Auge ist rot. | Mehrzahl unregelmäßig: oči.
+uho | das Ohr | nn | kö | Boli me *uho*. | Mir tut das Ohr weh. | Mehrzahl unregelmäßig: uši.
+zub | der Zahn | nm | kö | Boli me *zub*. | Ich habe Zahnschmerzen.
+trbuh | der Bauch | nm | kö | Boli ga *trbuh*. | Er hat Bauchschmerzen.
+leđa | der Rücken | np | kö | Bole me *leđa*. | Mir tut der Rücken weh. | Gibt es nur in der Mehrzahl.
+liječnik | der Arzt | nm | kö | *Liječnik* ima vremena sutra. | Der Arzt hat morgen Zeit. | Umgangssprachlich oft „doktor“. ;; =doktor
+ljekarna | die Apotheke | nf | kö | Gdje je najbliža *ljekarna*? | Wo ist die nächste Apotheke? | In Bosnien und Serbien: „apoteka“.
+lijek | das Medikament | nm | kö | Ovaj *lijek* pomaže protiv boli. | Dieses Medikament hilft gegen Schmerzen. | ~Arznei
+bolnica | das Krankenhaus | nf | kö | *Bolnica* je blizu. | Das Krankenhaus ist in der Nähe.
+prehlada | die Erkältung | nf | kö | Imam jaku *prehladu*. | Ich habe eine starke Erkältung.
+odjeća | die Kleidung | nf | al | Topla *odjeća* je u ormaru. | Die warme Kleidung ist im Schrank.
+majica | das T-Shirt | nf | al | Ova *majica* mi je prevelika. | Dieses T-Shirt ist mir zu groß.
+hlače | die Hose | np | al | Trebam nove *hlače*. | Ich brauche eine neue Hose. | Gibt es nur in der Mehrzahl.
+cipela | der Schuh | nf | al | Izgubila je jednu *cipelu*. | Sie hat einen Schuh verloren. | Meist in der Mehrzahl: cipele.
+haljina | das Kleid | nf | al | Crvena *haljina* ti lijepo stoji. | Das rote Kleid steht dir gut.
+jakna | die Jacke | nf | al | Ponesi *jaknu*, hladno je. | Nimm eine Jacke mit, es ist kalt.
+kupaći kostim | der Badeanzug | nm | al | Zaboravila sam *kupaći kostim*. | Ich habe den Badeanzug vergessen. | Badehose: „kupaće gaće“.
+ručnik | das Handtuch | nm | zu | *Ručnik* je mokar. | Das Handtuch ist nass. | In Bosnien und Serbien: „peškir“.
+torba | die Tasche | nf | al | Moja *torba* je teška. | Meine Tasche ist schwer.
+kišobran | der Regenschirm | nm | al | Zaboravio sam *kišobran*. | Ich habe den Regenschirm vergessen. | ~Schirm
+hladnjak | der Kühlschrank | nm | zu | *Hladnjak* je prazan. | Der Kühlschrank ist leer. | Umgangssprachlich oft „frižider“. ;; =frižider
+ormar | der Schrank | nm | zu | *Ormar* je pun. | Der Schrank ist voll.
+vrt | der Garten | nm | zu | Baka ima velik *vrt*. | Oma hat einen großen Garten.
+susjed | der Nachbar | nm | zu | Naš *susjed* je vrlo ljubazan. | Unser Nachbar ist sehr freundlich. | Weiblich: susjeda. In Bosnien: „komšija“.
+baka | die Großmutter, die Oma | nf | me | *Baka* peče kolače. | Oma backt Kuchen. | In Dalmatien auch „nona“.
+djed | der Großvater, der Opa | nm | me | Moj *djed* je bio ribar. | Mein Großvater war Fischer.
+rođendan | der Geburtstag | nm | me | Kada ti je *rođendan*? | Wann hast du Geburtstag?
+gost | der Gast | nm | me | Večeras nam dolazi *gost*. | Heute Abend kommt ein Gast zu uns. | Mehrzahl: gosti.
+dar | das Geschenk | nm | me | Hvala na daru, *dar* je prekrasan. | Danke für das Geschenk, es ist wunderschön. | Gleichbedeutend: „poklon“. ;; =poklon
+restoran | das Restaurant | nm | es | Ovaj *restoran* ima dobru ribu. | Dieses Restaurant hat guten Fisch.
+konobar | der Kellner | nm | es | *Konobar* donosi jelovnik. | Der Kellner bringt die Speisekarte.
+jelovnik | die Speisekarte | nm | es | Mogu li dobiti *jelovnik*? | Kann ich die Speisekarte bekommen? | ~Karte, Menü
+juha | die Suppe | nf | es | *Juha* je prevruća. | Die Suppe ist zu heiß. | In Bosnien und Serbien: „supa“ oder „čorba“.
+krumpir | die Kartoffel | nm | es | Prženi *krumpir* je fin. | Bratkartoffeln schmecken gut.
+riža | der Reis | nf | es | *Riža* je kuhana. | Der Reis ist gekocht.
+piletina | das Hähnchenfleisch | nf | es | *Piletina* s rižom, molim. | Hähnchen mit Reis, bitte. | ~Hähnchen, Hühnerfleisch
+rajčica | die Tomate | nf | es | Domaća *rajčica* je najbolja. | Die heimische Tomate ist die beste. | Umgangssprachlich auch „paradajz“ oder „pomidor“ (Dalmatien). ;; =paradajz
+luk | die Zwiebel | nm | es | Pizza bez *luka*, molim. | Eine Pizza ohne Zwiebeln, bitte. | Knoblauch heißt „češnjak“.
+sol | das Salz | nf | es | Paška *sol* je poznata. | Das Salz aus Pag ist bekannt. | Weiblich, obwohl es nicht auf -a endet.
+šećer | der Zucker | nm | es | U kavi nema *šećera*. | Im Kaffee ist kein Zucker.
+ulje | das Öl | nn | es | Maslinovo *ulje* je iz Istre. | Das Olivenöl ist aus Istrien.
+kolač | der Kuchen | nm | es | Ovaj *kolač* je preslatak. | Dieser Kuchen ist zu süß. | Torte heißt „torta“.
+čaša | das Glas (zum Trinken) | nf | es | *Čaša* vode, molim. | Ein Glas Wasser, bitte. | ~Glas
+boca | die Flasche | nf | es | Jedna *boca* crnog vina, molim. | Eine Flasche Rotwein, bitte. | Rotwein heißt auf Kroatisch „schwarzer Wein“. ;; =flaša
+nož | das Messer | nm | es | Ovaj *nož* je oštar. | Dieses Messer ist scharf.
+vilica | die Gabel | nf | es | Pala mi je *vilica*. | Mir ist die Gabel heruntergefallen.
+žlica | der Löffel | nf | es | *Žlica* je pored tanjura. | Der Löffel liegt neben dem Teller. | In Bosnien und Serbien: „kašika“.
+tanjur | der Teller | nm | es | *Tanjur* je pun. | Der Teller ist voll.
+putovnica | der Reisepass | nf | re | Vaša *putovnica*, molim. | Ihren Reisepass, bitte. | In Bosnien und Serbien: „pasoš“.
+kolodvor | der Bahnhof | nm | re | Glavni *kolodvor* je u centru. | Der Hauptbahnhof ist im Zentrum. | Busbahnhof: „autobusni kolodvor“.
+zračna luka | der Flughafen | nf | re | *Zračna luka* je izvan grada. | Der Flughafen liegt außerhalb der Stadt. | Umgangssprachlich: „aerodrom“. ;; =aerodrom
+zrakoplov | das Flugzeug | nm | re | *Zrakoplov* slijeće. | Das Flugzeug landet. | Im Alltag sagt man „avion“. ;; =avion
+brod | das Schiff | nm | re | *Brod* za Vis polazi u devet. | Das Schiff nach Vis fährt um neun ab.
+trajekt | die Fähre | nm | re | *Trajekt* za Brač vozi svaki sat. | Die Fähre nach Brač fährt jede Stunde. | ~Autofähre
+luka | der Hafen | nf | re | Splitska *luka* je velika. | Der Hafen von Split ist groß. | Luka ist auch ein häufiger Vorname.
+put | der Weg, die Reise, das Mal | nm | re | *Put* do plaže je kratak. | Der Weg zum Strand ist kurz. | „Prvi put“ heißt „zum ersten Mal“.
+most | die Brücke | nm | re | Pelješki *most* je nov. | Die Pelješac-Brücke ist neu.
+trg | der Platz | nm | re | Glavni *trg* je pun turista. | Der Hauptplatz ist voller Touristen.
+crkva | die Kirche | nf | ge | Stara *crkva* je na brdu. | Die alte Kirche steht auf dem Hügel.
+pošta | die Post | nf | al | *Pošta* radi do sedam. | Die Post hat bis sieben geöffnet.
+banka | die Bank (Geldinstitut) | nf | ar | *Banka* je zatvorena. | Die Bank ist geschlossen. | Eine Sitzbank heißt „klupa“. ;; ~Bank
+smještaj | die Unterkunft | nm | re | Tražimo *smještaj* za tri noći. | Wir suchen eine Unterkunft für drei Nächte.
+praznici | die Ferien, die Feiertage | np | re | Školski *praznici* počinju u lipnju. | Die Schulferien beginnen im Juni. | Einzahl „praznik“ heißt „Feiertag“.
+godišnji odmor | der Urlaub | nm | re | Kad imaš *godišnji odmor*? | Wann hast du Urlaub? | Im Alltag nur „godišnji“. ;; =godišnji, odmor
+glazba | die Musik | nf | re | *Glazba* je preglasna. | Die Musik ist zu laut. | In Bosnien und Serbien: „muzika“.
+pjesma | das Lied, das Gedicht | nf | re | Ovo je moja najdraža *pjesma*. | Das ist mein Lieblingslied.
+utakmica | das Spiel, das Match | nf | re | Večeras je važna *utakmica*. | Heute Abend ist ein wichtiges Spiel.
+nogomet | der Fußball | nm | re | Volim gledati *nogomet*. | Ich schaue gern Fußball. | In Bosnien und Serbien: „fudbal“.
+slika | das Bild, das Foto | nf | re | Lijepa *slika*! | Schönes Bild!
+jezik | die Sprache, die Zunge | nm | ge | Hrvatski *jezik* ima sedam padeža. | Die kroatische Sprache hat sieben Fälle.
+riječ | das Wort | nf | ge | Što znači ova *riječ*? | Was bedeutet dieses Wort? | Weiblich, obwohl es nicht auf -a endet.
+pitanje | die Frage | nn | ge | Imam jedno *pitanje*. | Ich habe eine Frage.
+odgovor | die Antwort | nm | ge | To je točan *odgovor*. | Das ist die richtige Antwort.
+učitelj | der Lehrer | nm | ar | Naš *učitelj* je strog. | Unser Lehrer ist streng. | Weiblich: učiteljica. Ab Klasse 5 und am Gymnasium: „profesor“.
+sretan | glücklich | aj | me | Danas sam jako *sretan*. | Heute bin ich sehr glücklich. | Eine Frau sagt: „sretna sam“.
+tužan | traurig | aj | me | Zašto si *tužan*? | Warum bist du traurig? | Weiblich: tužna.
+bolestan | krank | aj | kö | Šef je *bolestan*. | Der Chef ist krank. | Weiblich: bolesna.
+zdrav | gesund | aj | kö | Opet sam *zdrav*. | Ich bin wieder gesund. | Weiblich: zdrava.
+brz | schnell | aj | gr | Ovaj vlak je *brz*. | Dieser Zug ist schnell. | Weiblich: brza. Steigerung: brži.
+spor | langsam | aj | gr | Internet je danas *spor*. | Das Internet ist heute langsam. | Weiblich: spora.
+lagan | leicht | aj | gr | Kovčeg je *lagan*. | Der Koffer ist leicht. | Für „einfach“ sagt man auch „lak“. ;; =lak
+težak | schwer, schwierig | aj | gr | Ispit je bio *težak*. | Die Prüfung war schwer. | Weiblich: teška. Steigerung: teži.
+dug | lang | aj | gr | Pred nama je *dug* put. | Vor uns liegt ein langer Weg. | Weiblich: duga. Steigerung: dulji oder duži. ;; =dugačak
+kratak | kurz | aj | gr | Film je *kratak*. | Der Film ist kurz. | Weiblich: kratka. Steigerung: kraći.
+vruć | heiß | aj | na | Pazi, tanjur je *vruć*! | Vorsicht, der Teller ist heiß! | Weiblich: vruća.
+čist | sauber | aj | zu | Apartman je *čist*. | Das Apartment ist sauber. | Weiblich: čista.
+prljav | schmutzig | aj | zu | Pod je *prljav*. | Der Boden ist schmutzig. | Weiblich: prljava.
+otvoren | offen, geöffnet | aj | al | Muzej je *otvoren* do pet. | Das Museum ist bis fünf geöffnet. | Weiblich: otvorena.
+zatvoren | geschlossen | aj | al | Restoran je ponedjeljkom *zatvoren*. | Das Restaurant ist montags geschlossen. | ~zu
+slobodan | frei | aj | al | Je li ovaj stol *slobodan*? | Ist dieser Tisch frei? | Weiblich: slobodna.
+zauzet | besetzt, beschäftigt | aj | al | Danas sam jako *zauzet*. | Heute bin ich sehr beschäftigt. | Weiblich: zauzeta.
+važan | wichtig | aj | gr | To je *važan* sastanak. | Das ist ein wichtiges Treffen. | Weiblich: važna.

@@ -1,0 +1,39 @@
+biti | sein | ! | bio | budi | gr | | *Ja sam* iz Berlina. | Ich komme aus Berlin. | Jučer *smo bili* na plaži. | Gestern waren wir am Strand. | Verneint: nisam, nisi, nije, nismo, niste, nisu. In Fragen: „Jesi li …?“
+imati | haben | imam | imao | imaj | gr | | *Imam* dva brata. | Ich habe zwei Brüder. | Nismo *imali* vremena. | Wir hatten keine Zeit. | Verneint in einem Wort: nemam, nemaš, nema …
+ići | gehen, fahren | idem | išao/išla | idi | gr | otići | Sutra *idem* na posao. | Morgen gehe ich zur Arbeit. | Ljeti *smo išli* na more. | Im Sommer sind wir ans Meer gefahren.
+htjeti | wollen | ! | htio/htjela | - | gr | | *Hoću* spavati. | Ich will schlafen. | *Htio sam* platiti račun. | Ich wollte die Rechnung bezahlen. | Höflicher ist „želim“ oder „htio bih“. Verneint: neću, nećeš, neće …
+moći | können | mogu | mogao/mogla | - | gr | | *Možeš* li mi pomoći? | Kannst du mir helfen? | Nisam *mogao* doći. | Ich konnte nicht kommen. | „Fähigkeit gelernt“ drückt man mit „znati“ aus: Znam plivati.
+morati | müssen | moram | morao | - | gr | | *Moram* ići kući. | Ich muss nach Hause gehen. | *Morali smo* dugo čekati. | Wir mussten lange warten. | „Ne moraš“ heißt „du musst nicht“.
+trebati | brauchen, sollen | trebam | trebao | - | gr | zatrebati | *Trebam* novi mobitel. | Ich brauche ein neues Handy. | *Trebali smo* taksi. | Wir brauchten ein Taxi.
+raditi | arbeiten, machen | radim | radio | radi | ar | | Ona *radi* u školi. | Sie arbeitet in einer Schule. | Što *si radio* jučer? | Was hast du gestern gemacht?
+znati | wissen, kennen, können | znam | znao | znaj | gr | | Ne *znam* gdje je hotel. | Ich weiß nicht, wo das Hotel ist. | *Znao sam* odgovor. | Ich wusste die Antwort.
+razumjeti | verstehen | razumijem | razumio/razumjela | razumij | gr | | *Razumiješ* li me? | Verstehst du mich? | Nisam *razumio* pitanje. | Ich habe die Frage nicht verstanden.
+govoriti | sprechen | govorim | govorio | govori | gr | | *Govorite* li njemački? | Sprechen Sie Deutsch? | *Govorili smo* o filmu. | Wir haben über den Film gesprochen.
+učiti | lernen | učim | učio | uči | ar | naučiti | *Učim* hrvatski svaki dan. | Ich lerne jeden Tag Kroatisch. | *Učila sam* cijelu noć. | Ich habe die ganze Nacht gelernt.
+jesti | essen | jedem | jeo/jela | jedi | es | pojesti | Rado *jedem* ribu. | Ich esse gern Fisch. | Što *ste jeli* za večeru? | Was habt ihr zu Abend gegessen?
+piti | trinken | pijem | pio | pij | es | popiti | Ne *pijem* alkohol. | Ich trinke keinen Alkohol. | *Pili smo* kavu na rivi. | Wir haben an der Promenade Kaffee getrunken.
+spavati | schlafen | spavam | spavao | spavaj | al | | Beba *spava*. | Das Baby schläft. | Dobro *sam spavao*. | Ich habe gut geschlafen.
+živjeti | leben | živim | živio/živjela | živi | gr | | *Živimo* na otoku. | Wir leben auf einer Insel. | *Živjela sam* u Beču. | Ich habe in Wien gelebt.
+stanovati | wohnen | stanujem | stanovao | stanuj | zu | | *Stanujem* blizu centra. | Ich wohne in der Nähe des Zentrums. | *Stanovali smo* u istoj ulici. | Wir haben in derselben Straße gewohnt.
+voljeti | lieben, mögen | volim | volio/voljela | voli | me | zavoljeti | *Volim* te. | Ich liebe dich. | Uvijek *sam volio* more. | Ich habe das Meer immer geliebt.
+željeti | wünschen, möchten | želim | želio/željela | želi | gr | poželjeti | *Želim* rezervirati stol. | Ich möchte einen Tisch reservieren. | *Željela sam* sok od jabuke. | Ich wollte einen Apfelsaft.
+vidjeti | sehen | vidim | vidio/vidjela | vidi | gr | | *Vidim* more! | Ich sehe das Meer! | *Vidjeli smo* delfine. | Wir haben Delfine gesehen.
+gledati | schauen, ansehen | gledam | gledao | gledaj | re | pogledati | *Gledamo* film. | Wir schauen einen Film. | *Gledao sam* utakmicu. | Ich habe das Spiel geschaut.
+slušati | hören, zuhören | slušam | slušao | slušaj | re | poslušati | *Slušam* glazbu. | Ich höre Musik. | *Slušali smo* radio. | Wir haben Radio gehört.
+čitati | lesen | čitam | čitao | čitaj | re | pročitati | *Čitaš* li novine? | Liest du Zeitung? | *Čitala sam* tu knjigu. | Ich habe dieses Buch gelesen.
+pisati | schreiben | pišem | pisao | piši | al | napisati | *Pišem* poruku. | Ich schreibe eine Nachricht. | *Pisao sam* prijatelju. | Ich habe einem Freund geschrieben.
+kupovati | kaufen, einkaufen | kupujem | kupovao | kupuj | al | kupiti | *Kupujem* na tržnici. | Ich kaufe auf dem Markt ein. | *Kupovali smo* darove. | Wir haben Geschenke eingekauft.
+kupiti | kaufen (einmalig) | kupim | kupio | kupi | al | <kupovati | Kad *kupim* kruh, dolazim kući. | Wenn ich Brot gekauft habe, komme ich nach Hause. | *Kupila sam* karte. | Ich habe die Karten gekauft. | ~kaufen
+kuhati | kochen | kuham | kuhao | kuhaj | es | skuhati | Tko *kuha* danas? | Wer kocht heute? | *Kuhao sam* juhu. | Ich habe Suppe gekocht.
+platiti | bezahlen | platim | platio | plati | ar | <plaćati | Kad *platim* račun, idemo. | Wenn ich die Rechnung bezahlt habe, gehen wir. | Već *smo platili*. | Wir haben schon bezahlt. | ~zahlen
+čekati | warten | čekam | čekao | čekaj | al | pričekati | *Čekam* autobus. | Ich warte auf den Bus. | Dugo *sam čekala*. | Ich habe lange gewartet. | Ohne Präposition: „čekati“ + Akkusativ.
+doći | kommen | dođem | došao/došla | dođi | gr | <dolaziti | Kad *dođeš* kući, nazovi me. | Wenn du nach Hause kommst, ruf mich an. | Ana *je došla* sama. | Ana ist allein gekommen.
+dolaziti | kommen (gerade, regelmäßig) | dolazim | dolazio | dolazi | gr | doći | *Dolazim* odmah! | Ich komme sofort! | Često *su dolazili* k nama. | Sie kamen oft zu uns. | ~kommen
+pitati | fragen | pitam | pitao | pitaj | gr | upitati | Smijem li nešto *pitati*? | Darf ich etwas fragen? | *Pitala sam* konobara. | Ich habe den Kellner gefragt.
+zvati se | heißen | zovem se | zvao se | zovi se | me | | *Zovem se* Tomislav. | Ich heiße Tomislav. | Pas *se zvao* Rex. | Der Hund hieß Rex.
+dati | geben | dam | dao | daj | al | <davati | *Daj* mi vodu, molim te. | Gib mir bitte das Wasser. | *Dao sam* joj ključ. | Ich habe ihr den Schlüssel gegeben.
+otvoriti | öffnen | otvorim | otvorio | otvori | zu | <otvarati | *Otvori* prozor, molim te. | Öffne bitte das Fenster. | *Otvorila sam* vrata. | Ich habe die Tür geöffnet. | ~aufmachen
+zatvoriti | schließen | zatvorim | zatvorio | zatvori | zu | <zatvarati | *Zatvori* vrata! | Mach die Tür zu! | *Zatvorili smo* prozore. | Wir haben die Fenster geschlossen. | ~zumachen
+početi | anfangen, beginnen | počnem | počeo/počela | počni | gr | <počinjati | Kad *počne* film, budi tiho. | Wenn der Film anfängt, sei leise. | Koncert *je počeo*. | Das Konzert hat angefangen.
+plivati | schwimmen | plivam | plivao | plivaj | re | | Djeca *plivaju* u moru. | Die Kinder schwimmen im Meer. | *Plivali smo* do otoka. | Wir sind bis zur Insel geschwommen.
+putovati | reisen | putujem | putovao | putuj | re | otputovati | Ljeti *putujemo* u Dalmaciju. | Im Sommer reisen wir nach Dalmatien. | *Putovala sam* vlakom. | Ich bin mit dem Zug gereist.

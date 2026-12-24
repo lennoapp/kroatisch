@@ -1,0 +1,43 @@
+ustajati | aufstehen (regelmäßig) | ustajem | ustajao | ustaj | al | ustati | *Ustajem* u sedam. | Ich stehe um sieben auf. | Kao dijete *sam ustajala* rano. | Als Kind bin ich früh aufgestanden. | ~aufstehen
+ustati | aufstehen (einmal) | ustanem | ustao | ustani | al | <ustajati | *Ustani*, kasnimo! | Steh auf, wir sind spät dran! | Jutros *sam ustao* u pet. | Heute Morgen bin ich um fünf aufgestanden. | ~aufstehen
+tuširati se | sich duschen | tuširam se | tuširao se | tuširaj se | kö | istuširati se | *Tuširam se* ujutro. | Ich dusche morgens. | *Tuširao sam se* na plaži. | Ich habe am Strand geduscht. | ~duschen
+oprati | waschen, spülen | operem | oprao | operi | zu | <prati | *Operi* ruke! | Wasch dir die Hände! | *Oprala sam* suđe. | Ich habe das Geschirr gespült.
+čistiti | putzen, reinigen | čistim | čistio | čisti | zu | očistiti | Subotom *čistimo* stan. | Samstags putzen wir die Wohnung. | *Čistio sam* kuhinju. | Ich habe die Küche geputzt.
+nositi | tragen | nosim | nosio | nosi | al | | Danas *nosim* novu jaknu. | Heute trage ich eine neue Jacke. | *Nosio je* teške torbe. | Er trug schwere Taschen.
+donijeti | bringen, mitbringen | donesem | donio/donijela | donesi | es | <donositi | *Donesite* nam račun, molim. | Bringen Sie uns bitte die Rechnung. | *Donijela sam* kolače. | Ich habe Kuchen mitgebracht.
+uzeti | nehmen | uzmem | uzeo/uzela | uzmi | al | <uzimati | *Uzmi* kišobran. | Nimm einen Regenschirm. | *Uzeli smo* taksi. | Wir haben ein Taxi genommen.
+staviti | legen, stellen | stavim | stavio | stavi | zu | <stavljati | *Stavi* mlijeko u hladnjak. | Stell die Milch in den Kühlschrank. | Gdje *si stavio* ključeve? | Wohin hast du die Schlüssel gelegt? | ~setzen, hinlegen, hinstellen
+tražiti | suchen, verlangen | tražim | tražio | traži | al | potražiti | *Tražim* svoj mobitel. | Ich suche mein Handy. | *Tražili smo* te svuda. | Wir haben dich überall gesucht.
+naći | finden | nađem | našao/našla | nađi | al | <nalaziti | Ne mogu *naći* naočale. | Ich kann die Brille nicht finden. | *Našla sam* stan! | Ich habe eine Wohnung gefunden! | Gleichbedeutend: „pronaći“.
+izgubiti | verlieren | izgubim | izgubio | izgubi | al | <gubiti | Pazi da ne *izgubiš* kartu. | Pass auf, dass du die Karte nicht verlierst. | *Izgubio sam* novčanik. | Ich habe den Geldbeutel verloren.
+zaboraviti | vergessen | zaboravim | zaboravio | zaboravi | gr | <zaboravljati | Uvijek *zaboravim* lozinku. | Ich vergesse immer das Passwort. | *Zaboravila sam* njegovo ime. | Ich habe seinen Namen vergessen.
+sjećati se | sich erinnern | sjećam se | sjećao se | sjećaj se | me | sjetiti se | *Sjećaš se* tog ljeta? | Erinnerst du dich an jenen Sommer? | Dobro *se sjećao* rata. | Er erinnerte sich gut an den Krieg. | Mit Genitiv: „sjećam se tebe“.
+misliti | denken, meinen | mislim | mislio | misli | gr | | *Mislim* da imaš pravo. | Ich denke, du hast recht. | *Mislila sam* na tebe. | Ich habe an dich gedacht. | „Denken an“ heißt „misliti na“ + Akkusativ.
+reći | sagen (einmal) | - | rekao/rekla | reci | gr | <govoriti | *Reci* mi istinu. | Sag mir die Wahrheit. | Što *si rekao*? | Was hast du gesagt? | Das Präsens wird selten benutzt, man nimmt „kažem“ von „kazati“. ;; ~sagen
+kazati | sagen | kažem | kazao | kaži | gr | | Kako se to *kaže*? | Wie sagt man das? | *Kazali su* da dolaze. | Sie haben gesagt, dass sie kommen.
+odgovoriti | antworten | odgovorim | odgovorio | odgovori | gr | <odgovarati | *Odgovori* mi, molim te. | Antworte mir bitte. | Nije *odgovorila* na poruku. | Sie hat nicht auf die Nachricht geantwortet.
+zvati | rufen, anrufen, nennen | zovem | zvao | zovi | al | nazvati | *Zovi* me sutra. | Ruf mich morgen an. | *Zvala sam* te dvaput. | Ich habe dich zweimal angerufen.
+javiti se | sich melden | javim se | javio se | javi se | al | <javljati se | *Javi se* kad stigneš. | Melde dich, wenn du ankommst. | Nije *se javio* danima. | Er hat sich tagelang nicht gemeldet.
+poslati | schicken, senden | pošaljem | poslao | pošalji | al | <slati | *Pošalji* mi adresu. | Schick mir die Adresse. | *Poslala sam* ti sliku. | Ich habe dir ein Bild geschickt.
+dobiti | bekommen | dobijem | dobio | dobij | al | <dobivati | Mogu li *dobiti* čašu vode? | Kann ich ein Glas Wasser bekommen? | *Dobio sam* posao! | Ich habe den Job bekommen! | ~erhalten, kriegen
+pomoći | helfen | pomognem | pomogao/pomogla | pomozi | gr | <pomagati | *Pomozi* mi, molim te! | Hilf mir bitte! | Puno si mi *pomogla*. | Du hast mir sehr geholfen. | Mit Dativ: „pomoći prijatelju“.
+sjediti | sitzen | sjedim | sjedio/sjedila | sjedi | al | | *Sjedimo* na terasi. | Wir sitzen auf der Terrasse. | *Sjedio sam* pored nje. | Ich saß neben ihr.
+stajati | stehen | stojim | stajao | stoj | al | | Auto *stoji* ispred kuće. | Das Auto steht vor dem Haus. | *Stajali smo* u redu. | Wir standen in der Schlange.
+ležati | liegen | ležim | ležao/ležala | lezi | al | | *Ležim* na plaži. | Ich liege am Strand. | Cijeli dan *je ležao* u krevetu. | Er lag den ganzen Tag im Bett.
+trčati | laufen, rennen | trčim | trčao | trči | re | | *Trčim* tri puta tjedno. | Ich laufe dreimal pro Woche. | Pas *je trčao* za loptom. | Der Hund rannte dem Ball hinterher.
+hodati | gehen (zu Fuß), laufen | hodam | hodao | hodaj | re | | Polako *hodamo* uz more. | Wir gehen langsam am Meer entlang. | *Hodali smo* satima. | Wir sind stundenlang gelaufen. | „Hodati s nekim“ heißt auch „mit jemandem zusammen sein“.
+voziti | fahren (ein Fahrzeug) | vozim | vozio | vozi | re | | Tko *vozi*? | Wer fährt? | *Vozila sam* cijelu noć. | Ich bin die ganze Nacht gefahren. | ~fahren
+stići | ankommen, es schaffen | stignem | stigao/stigla | stigni | re | <stizati | Kad *stignete* u Split? | Wann kommt ihr in Split an? | Vlak *je stigao* na vrijeme. | Der Zug ist pünktlich angekommen.
+krenuti | losgehen, losfahren | krenem | krenuo | kreni | re | <kretati | *Krenimo* odmah! | Lass uns sofort losgehen! | *Krenuli smo* prekasno. | Wir sind zu spät losgefahren. | ~aufbrechen
+vratiti se | zurückkommen | vratim se | vratio se | vrati se | re | <vraćati se | *Vrati se* brzo! | Komm schnell zurück! | *Vratila sam se* jučer. | Ich bin gestern zurückgekommen. | ~zurückkehren
+ostati | bleiben | ostanem | ostao | ostani | gr | <ostajati | *Ostani* još malo. | Bleib noch ein bisschen. | *Ostali smo* doma. | Wir sind zu Hause geblieben.
+rezervirati | reservieren, buchen | rezerviram | rezervirao | rezerviraj | re | | Želim *rezervirati* sobu. | Ich möchte ein Zimmer reservieren. | *Rezervirali smo* stol za dvoje. | Wir haben einen Tisch für zwei reserviert.
+naručiti | bestellen | naručim | naručio | naruči | es | <naručivati | Mogu li *naručiti*? | Kann ich bestellen? | *Naručio sam* ribu. | Ich habe Fisch bestellt.
+igrati | spielen | igram | igrao | igraj | re | odigrati | *Igramo* odbojku na pijesku. | Wir spielen Beachvolleyball. | *Igrala sam* tenis. | Ich habe Tennis gespielt. | Musik „spielt“ man mit „svirati“.
+pjevati | singen | pjevam | pjevao | pjevaj | re | otpjevati | Ona lijepo *pjeva*. | Sie singt schön. | *Pjevali smo* cijelu večer. | Wir haben den ganzen Abend gesungen.
+plesati | tanzen | plešem | plesao | pleši | re | | Ne znam *plesati*. | Ich kann nicht tanzen. | *Plesali su* do jutra. | Sie haben bis zum Morgen getanzt.
+smijati se | lachen | smijem se | smijao se | smij se | me | nasmijati se | Zašto *se smiješ*? | Warum lachst du? | *Smijali smo se* cijelu večer. | Wir haben den ganzen Abend gelacht. | Nicht verwechseln mit „smjeti“ (dürfen): ja smijem.
+smjeti | dürfen | smijem/smiju | smio/smjela | - | gr | | *Smijem* li ući? | Darf ich hereinkommen? | Nismo *smjeli* fotografirati. | Wir durften nicht fotografieren.
+osjećati se | sich fühlen | osjećam se | osjećao se | osjećaj se | me | osjetiti se | *Osjećam se* bolje. | Ich fühle mich besser. | *Osjećala sam se* loše. | Ich habe mich schlecht gefühlt.
+odmarati se | sich ausruhen | odmaram se | odmarao se | odmaraj se | re | odmoriti se | Danas *se odmaramo*. | Heute ruhen wir uns aus. | *Odmarala sam se* na moru. | Ich habe mich am Meer erholt. | ~sich erholen
+upoznati | kennenlernen | upoznam | upoznao | upoznaj | me | <upoznavati | Želim *upoznati* tvoju obitelj. | Ich möchte deine Familie kennenlernen. | *Upoznali smo* se u školi. | Wir haben uns in der Schule kennengelernt.

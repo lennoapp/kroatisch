@@ -1,0 +1,146 @@
+međutim | jedoch, allerdings | av | gr | *Međutim*, nije sve tako jednostavno. | Allerdings ist nicht alles so einfach.
+ipak | doch, trotzdem | av | gr | *Ipak* sam odlučio ostati. | Ich habe mich doch entschieden zu bleiben. | ~dennoch
+stoga | daher, folglich | w | gr | Ceste su zatvorene, *stoga* ostajemo. | Die Straßen sind gesperrt, daher bleiben wir. | Gehobener als „zato“. ;; ~deshalb, deswegen
+dakle | also | av | gr | *Dakle*, što predlažete? | Also, was schlagen Sie vor? | ~folglich
+naime | nämlich | av | gr | Ne mogu doći, *naime* putujem. | Ich kann nicht kommen, ich verreise nämlich.
+štoviše | mehr noch, ja sogar | av | gr | Bilo je dobro, *štoviše*, izvrsno. | Es war gut, mehr noch, hervorragend. | ~darüber hinaus
+navodno | angeblich | av | ge | *Navodno* se ženi u svibnju. | Angeblich heiratet er im Mai.
+očito | offensichtlich | av | gr | *Očito* je zaboravio. | Offensichtlich hat er es vergessen. | ~offenbar
+vjerojatno | wahrscheinlich | av | gr | *Vjerojatno* ćemo zakasniti. | Wahrscheinlich werden wir zu spät kommen.
+zasigurno | sicherlich, gewiss | av | gr | To će *zasigurno* pomoći. | Das wird sicherlich helfen. | ~bestimmt
+djelomično | teilweise | av | gr | *Djelomično* se slažem. | Ich stimme teilweise zu. | ~zum Teil
+postupno | allmählich, schrittweise | av | zz | Stanje se *postupno* poboljšava. | Der Zustand bessert sich allmählich. | ~nach und nach
+istodobno | gleichzeitig | av | zz | Ne mogu raditi dvije stvari *istodobno*. | Ich kann nicht zwei Dinge gleichzeitig tun. | Auch „istovremeno“. ;; =istovremeno
+trenutačno | derzeit, im Moment | av | zz | *Trenutačno* smo zatvoreni. | Derzeit haben wir geschlossen. | Oft auch „trenutno“. ;; =trenutno ;; ~momentan
+odavno | seit Langem, längst | av | zz | To *odavno* znam. | Das weiß ich längst.
+slučajno | zufällig, aus Versehen | av | gr | *Slučajno* smo se sreli. | Wir haben uns zufällig getroffen. | ~versehentlich
+namjerno | absichtlich | av | gr | Nisam to učinio *namjerno*. | Ich habe das nicht absichtlich getan. | ~mit Absicht
+uzalud | vergeblich, umsonst | av | gr | *Uzalud* smo čekali. | Wir haben vergeblich gewartet. | ~vergebens
+inače | sonst, übrigens | av | gr | Požuri, *inače* ćemo zakasniti. | Beeil dich, sonst kommen wir zu spät. | ~normalerweise, ansonsten
+usput | übrigens, unterwegs | av | gr | *Usput*, jesi li platio račun? | Übrigens, hast du die Rechnung bezahlt? | ~nebenbei
+osim | außer | w | gr | Došli su svi *osim* Ivana. | Alle außer Ivan sind gekommen. | Mit Genitiv.
+pomoću | mithilfe von, mittels | w | gr | Otvorio je *pomoću* noža. | Er hat es mithilfe eines Messers geöffnet. | Mit Genitiv. ;; ~mithilfe, mit Hilfe von
+s obzirom na | angesichts, in Anbetracht | w | gr | *S obzirom na* cijenu, vrijedi. | Angesichts des Preises lohnt es sich. | Mit Akkusativ. ;; ~im Hinblick auf
+bez obzira na | ungeachtet, unabhängig von | w | gr | Idemo *bez obzira na* vrijeme. | Wir gehen unabhängig vom Wetter. | Mit Akkusativ.
+u vezi s | in Bezug auf, bezüglich | w | gr | Zovem *u vezi s* oglasom. | Ich rufe bezüglich der Anzeige an. | Mit Instrumental.
+u skladu s | in Übereinstimmung mit, gemäß | w | ge | Radimo *u skladu s* pravilima. | Wir arbeiten gemäß den Regeln. | Mit Instrumental.
+kako bi | um … zu, damit | w | gr | Štedi *kako bi* otišla na put. | Sie spart, um auf Reisen zu gehen. | Gehobener als „da“. ;; ~um zu
+budući da | da (weil) | w | gr | *Budući da* je kasno, idem. | Da es spät ist, gehe ich. | ~da, weil
+ukoliko | sofern, falls | w | gr | *Ukoliko* imate pitanja, javite se. | Sofern Sie Fragen haben, melden Sie sich. | Förmlicher als „ako“. ;; ~wenn
+na kraju krajeva | letzten Endes, schließlich | au | rw | *Na kraju krajeva*, to je tvoj život. | Letzten Endes ist es dein Leben. | ~am Ende
+drugim riječima | mit anderen Worten | au | rw | *Drugim riječima*, nemamo novca. | Mit anderen Worten, wir haben kein Geld.
+imati pravo | recht haben | au | rw | Moraš priznati da *imam pravo*. | Du musst zugeben, dass ich recht habe. | ~Recht haben
+držati palčeve | die Daumen drücken | au | rw | *Držim ti palčeve*! | Ich drücke dir die Daumen! | Wörtlich: „die Daumen halten“.
+imati putra na glavi | Dreck am Stecken haben | au | rw | On *ima putra na glavi*. | Er hat Dreck am Stecken. | Wörtlich: „Butter auf dem Kopf haben“.
+nije šija nego vrat | das ist gehupft wie gesprungen | au | rw | Vlak ili autobus, *nije šija nego vrat*. | Zug oder Bus, das ist gehupft wie gesprungen. | Wörtlich: „nicht Nacken, sondern Hals“. ;; ~das ist Jacke wie Hose, das ist dasselbe
+tko rano rani, dvije sreće grabi | Morgenstund hat Gold im Mund | au | rw | Ustani, *tko rano rani, dvije sreće grabi*! | Steh auf, Morgenstund hat Gold im Mund! | Wörtlich: „Wer früh aufsteht, greift zweimal nach dem Glück.“
+praviti od muhe slona | aus einer Mücke einen Elefanten machen | au | rw | Nemoj *praviti od muhe slona*. | Mach aus einer Mücke keinen Elefanten. | Im Kroatischen ist es eine Fliege.
+bez dlake na jeziku | ohne ein Blatt vor den Mund zu nehmen | au | rw | Govori *bez dlake na jeziku*. | Er redet, ohne ein Blatt vor den Mund zu nehmen. | Wörtlich: „ohne Haar auf der Zunge“.
+pasti s Marsa | hinterm Mond leben | au | rw | Pa gdje živiš, jesi li *pao s Marsa*? | Wo lebst du denn, lebst du hinterm Mond? | Wörtlich: „vom Mars gefallen sein“.
+iz prve ruke | aus erster Hand | au | rw | Znam to *iz prve ruke*. | Ich weiß das aus erster Hand.
+polako, ali sigurno | langsam, aber sicher | au | rw | *Polako, ali sigurno* napredujemo. | Langsam, aber sicher machen wir Fortschritte.
+fjaka | süßes Nichtstun, die Trägheit in der Sommerhitze | nf | rw | Uhvatila me *fjaka*. | Mich hat die Sommerträgheit gepackt. | Dalmatinisches Lebensgefühl an heißen Tagen. ;; ~Trägheit, das süße Nichtstun
+stvarnost | die Wirklichkeit, die Realität | nf | ge | *Stvarnost* je drugačija. | Die Wirklichkeit ist anders.
+odgovornost | die Verantwortung | nf | ar | Preuzimam *odgovornost*. | Ich übernehme die Verantwortung.
+sigurnost | die Sicherheit | nf | ge | *Sigurnost* je na prvom mjestu. | Sicherheit steht an erster Stelle.
+budućnost | die Zukunft | nf | zz | Razmišljamo o *budućnosti*. | Wir denken über die Zukunft nach.
+prošlost | die Vergangenheit | nf | zz | Pusti *prošlost* na miru. | Lass die Vergangenheit ruhen.
+sadašnjost | die Gegenwart | nf | zz | Živi u *sadašnjosti*. | Lebe in der Gegenwart.
+vlast | die Macht, die Behörde | nf | ge | *Vlast* mora slušati građane. | Die Regierenden müssen auf die Bürger hören. | ~Regierung, Staatsgewalt
+vlada | die Regierung | nf | ge | *Vlada* je podnijela ostavku. | Die Regierung ist zurückgetreten.
+izbori | die Wahlen | np | ge | *Izbori* su u nedjelju. | Die Wahlen sind am Sonntag. | Einzahl „izbor“ heißt „Auswahl“.
+stranka | die Partei | nf | ge | Koja *stranka* vodi? | Welche Partei liegt vorn?
+glas | die Stimme | nm | ge | Svaki *glas* je važan. | Jede Stimme ist wichtig. | Beim Sprechen und bei Wahlen.
+zastupnik | der Abgeordnete, der Vertreter | nm | ge | *Zastupnik* je postavio pitanje. | Der Abgeordnete stellte eine Frage. | Weiblich: zastupnica.
+građanin | der Bürger | nm | ge | Svaki *građanin* ima pravo glasa. | Jeder Bürger hat Wahlrecht. | Mehrzahl: građani.
+pravo | das Recht | nn | ge | Imate *pravo* na odvjetnika. | Sie haben das Recht auf einen Anwalt. | ~Jura
+sud | das Gericht | nm | ge | *Sud* je donio presudu. | Das Gericht hat ein Urteil gefällt.
+odvjetnik | der Rechtsanwalt | nm | ge | Trebam dobrog *odvjetnika*. | Ich brauche einen guten Anwalt. | In Bosnien und Serbien: „advokat“. ;; ~Anwalt
+dokaz | der Beweis | nm | ge | Nemaju nijedan *dokaz*. | Sie haben keinen einzigen Beweis.
+kazna | die Strafe | nf | ge | *Kazna* za parkiranje je visoka. | Die Strafe fürs Parken ist hoch. | ~Bußgeld
+zločin | das Verbrechen | nm | ge | *Zločin* još nije riješen. | Das Verbrechen ist noch nicht aufgeklärt.
+rat | der Krieg | nm | ge | *Rat* je završio 1995. godine. | Der Krieg endete 1995. | Den Kroatienkrieg nennt man „Domovinski rat“. Falscher Freund: „Rat“ heißt „savjet“.
+mir | der Frieden, die Ruhe | nm | ge | Svi žele *mir*. | Alle wollen Frieden. | Falscher Freund: Das deutsche „mir“ heißt „mi“ oder „meni“.
+stanovništvo | die Bevölkerung | nn | ge | *Stanovništvo* stari. | Die Bevölkerung altert.
+useljenik | der Einwanderer | nm | ge | Moj djed je bio *useljenik*. | Mein Großvater war Einwanderer. | Der Auswanderer heißt „iseljenik“.
+domovina | die Heimat, das Vaterland | nf | ge | *Domovina* mu nedostaje. | Er vermisst seine Heimat. | Die engere Heimat heißt „zavičaj“.
+povijest | die Geschichte (Historie) | nf | ge | Zanima me *povijest* Dalmacije. | Mich interessiert die Geschichte Dalmatiens. | Eine erzählte Geschichte heißt „priča“. In Bosnien und Serbien: „istorija“, „historija“. ;; ~Geschichte
+priča | die Geschichte (Erzählung) | nf | re | To je duga *priča*. | Das ist eine lange Geschichte. | Das Verb dazu ist „pričati“, daher der Name der App. ;; ~Geschichte, Erzählung
+stoljeće | das Jahrhundert | nn | zz | Živimo u 21. *stoljeću*. | Wir leben im 21. Jahrhundert. | In Bosnien und Serbien: „vijek“, „vek“.
+razdoblje | der Zeitraum, die Epoche | nn | zz | Bilo je to teško *razdoblje*. | Das war eine schwere Zeit. | ~Periode, Zeitabschnitt
+utjecaj | der Einfluss | nm | ge | Mletački *utjecaj* se vidi svuda. | Der venezianische Einfluss ist überall zu sehen.
+posljedica | die Folge, die Konsequenz | nf | ge | Svaka odluka ima *posljedicu*. | Jede Entscheidung hat eine Folge.
+uzrok | die Ursache | nm | ge | *Uzrok* požara nije poznat. | Die Ursache des Brandes ist nicht bekannt.
+svrha | der Zweck | nf | ge | Koja je *svrha* sastanka? | Was ist der Zweck der Besprechung? | ~Sinn
+učinak | die Wirkung, der Effekt | nm | ar | Lijek ima brz *učinak*. | Das Medikament hat eine schnelle Wirkung.
+napredak | der Fortschritt | nm | ar | Vidim velik *napredak*. | Ich sehe einen großen Fortschritt.
+razvoj | die Entwicklung | nm | ar | *Razvoj* turizma je brz. | Die Entwicklung des Tourismus ist schnell.
+istraživanje | die Forschung, die Untersuchung | nn | ar | *Istraživanje* traje dvije godine. | Die Untersuchung dauert zwei Jahre. | ~Studie
+znanost | die Wissenschaft | nf | ar | *Znanost* se stalno mijenja. | Die Wissenschaft verändert sich ständig. | In Bosnien und Serbien: „nauka“.
+stručnjak | der Fachmann, der Experte | nm | ar | On je *stručnjak* za more. | Er ist Experte für das Meer. | Weiblich: stručnjakinja.
+poduzetnik | der Unternehmer | nm | ar | Moj ujak je *poduzetnik*. | Mein Onkel ist Unternehmer. | Weiblich: poduzetnica.
+gospodarstvo | die Wirtschaft | nn | ar | *Gospodarstvo* ovisi o turizmu. | Die Wirtschaft hängt vom Tourismus ab. | „Ekonomija“ geht auch. ;; =ekonomija
+tržište | der Markt (Wirtschaft) | nn | ar | *Tržište* nekretnina je napeto. | Der Immobilienmarkt ist angespannt. | Der Obst- und Gemüsemarkt heißt „tržnica“ oder „plac“. ;; ~Markt
+ponuda | das Angebot | nf | ar | To je poštena *ponuda*. | Das ist ein faires Angebot.
+potražnja | die Nachfrage | nf | ar | *Potražnja* raste. | Die Nachfrage steigt.
+ugovor | der Vertrag | nm | ar | *Ugovor* vrijedi godinu dana. | Der Vertrag gilt ein Jahr.
+dug | die Schuld (Geld) | nm | ar | Vratio je cijeli *dug*. | Er hat die ganze Schuld zurückgezahlt. | Als Adjektiv heißt „dug“ „lang“. ;; ~die Schulden, Schulden
+zajam | das Darlehen, der Kredit | nm | ar | Uzeli smo *zajam* za stan. | Wir haben ein Darlehen für die Wohnung aufgenommen. | Bei der Bank meist „kredit“. ;; =kredit
+osiguranje | die Versicherung | nn | ar | Imate li putno *osiguranje*? | Haben Sie eine Reiseversicherung?
+natječaj | die Ausschreibung | nm | ar | *Natječaj* je otvoren do petka. | Die Ausschreibung läuft bis Freitag. | Auch für Stellen im öffentlichen Dienst. ;; ~Stellenausschreibung
+nezaposlenost | die Arbeitslosigkeit | nf | ar | *Nezaposlenost* pada. | Die Arbeitslosigkeit sinkt.
+mirovina | die Rente | nf | ar | Baka je u *mirovini*. | Oma ist in Rente. | In Bosnien und Serbien: „penzija“. ;; ~Pension
+rok | die Frist | nm | ar | *Rok* istječe sutra. | Die Frist läuft morgen ab. | ~Deadline, Termin
+sukob | der Konflikt | nm | me | Izbjegavam *sukob*. | Ich vermeide Konflikte.
+povjerenje | das Vertrauen | nn | me | *Povjerenje* se gradi godinama. | Vertrauen wird über Jahre aufgebaut.
+poštovanje | der Respekt | nn | me | Zaslužuje *poštovanje*. | Er verdient Respekt. | In Briefen steht „S poštovanjem“ für „Mit freundlichen Grüßen“. ;; ~Achtung
+zahvalnost | die Dankbarkeit | nf | me | Osjećam veliku *zahvalnost*. | Ich empfinde große Dankbarkeit.
+krivnja | die Schuld (moralisch) | nf | me | Osjeća *krivnju*. | Er empfindet Schuld. | „Ja sam kriv“ heißt „Ich bin schuld“. ;; ~Schuld
+ponos | der Stolz | nm | me | Sin je njezin *ponos*. | Der Sohn ist ihr Stolz.
+zavist | der Neid | nf | me | *Zavist* je loš savjetnik. | Neid ist ein schlechter Ratgeber. | Weiblich, obwohl es nicht auf -a endet.
+hrabrost | der Mut | nf | me | Za to treba *hrabrost*. | Dafür braucht man Mut.
+samopouzdanje | das Selbstvertrauen | nn | me | Nedostaje mu *samopouzdanje*. | Ihm fehlt das Selbstvertrauen.
+navika | die Gewohnheit | nf | al | To je loša *navika*. | Das ist eine schlechte Angewohnheit. | ~Angewohnheit
+ponašanje | das Verhalten, das Benehmen | nn | me | Njegovo *ponašanje* me čudi. | Sein Verhalten wundert mich.
+odgoj | die Erziehung | nm | me | *Odgoj* djece nije lak. | Kindererziehung ist nicht leicht.
+djetinjstvo | die Kindheit | nn | me | Imala sam lijepo *djetinjstvo*. | Ich hatte eine schöne Kindheit.
+starost | das Alter (Lebensphase) | nf | me | *Starost* ima svoje prednosti. | Das Alter hat seine Vorteile. | Das Alter in Jahren heißt „dob“. ;; ~Alter
+prednost | der Vorteil | nf | ge | To je velika *prednost*. | Das ist ein großer Vorteil. | Im Verkehr auch „Vorfahrt“.
+nedostatak | der Nachteil, der Mangel | nm | ge | Jedini *nedostatak* je cijena. | Der einzige Nachteil ist der Preis.
+pritisak | der Druck | nm | kö | Radim pod *pritiskom*. | Ich arbeite unter Druck. | Blutdruck heißt „krvni tlak“.
+umor | die Müdigkeit | nm | kö | Svladao me *umor*. | Die Müdigkeit hat mich überwältigt.
+ozljeda | die Verletzung | nf | kö | *Ozljeda* nije teška. | Die Verletzung ist nicht schwer.
+upala | die Entzündung | nf | kö | Ima *upalu* grla. | Er hat eine Halsentzündung.
+lijek protiv bolova | das Schmerzmittel | nm | kö | Uzela sam *lijek protiv bolova*. | Ich habe ein Schmerzmittel genommen.
+zagađenje | die Verschmutzung | nn | na | *Zagađenje* mora je velik problem. | Die Meeresverschmutzung ist ein großes Problem. | ~Umweltverschmutzung
+suša | die Dürre | nf | na | Ljetna *suša* šteti maslinama. | Die Sommerdürre schadet den Oliven. | ~Trockenheit
+požar | der Brand | nm | na | *Požar* je pod kontrolom. | Der Brand ist unter Kontrolle. | ~Feuer, Waldbrand
+potres | das Erdbeben | nm | na | *Potres* je oštetio staru jezgru. | Das Erdbeben hat den Altstadtkern beschädigt.
+izvor | die Quelle | nm | na | *Izvor* rijeke Cetine je dubok. | Die Quelle des Flusses Cetina ist tief. | Auch eine Informationsquelle.
+vrh | der Gipfel, die Spitze | nm | na | Popeli smo se na *vrh*. | Wir sind auf den Gipfel gestiegen.
+val | die Welle | nm | na | *Val* je prevrnuo čamac. | Die Welle hat das Boot umgeworfen.
+dubina | die Tiefe | nf | na | *Dubina* je deset metara. | Die Tiefe beträgt zehn Meter.
+nasljeđe | das Erbe (kulturell) | nn | ge | Klapa je dio našeg *nasljeđa*. | Der Klapa-Gesang ist Teil unseres Erbes. | Ein geerbtes Vermögen heißt „nasljedstvo“. ;; ~Erbe, Kulturerbe
+izložba | die Ausstellung | nf | re | *Izložba* je otvorena do lipnja. | Die Ausstellung ist bis Juni geöffnet.
+predstava | die Vorstellung, die Aufführung | nf | re | *Predstava* počinje u osam. | Die Vorstellung beginnt um acht. | ~Theatervorstellung
+književnost | die Literatur | nf | re | Studira hrvatsku *književnost*. | Sie studiert kroatische Literatur.
+roman | der Roman | nm | re | Čitam zanimljiv *roman*. | Ich lese einen interessanten Roman.
+znamenitost | die Sehenswürdigkeit | nf | re | Arena je najpoznatija *znamenitost* Pule. | Die Arena ist die bekannteste Sehenswürdigkeit von Pula.
+učinkovit | wirksam, effizient | aj | ar | Lijek je vrlo *učinkovit*. | Das Medikament ist sehr wirksam. | Weiblich: učinkovita. ;; ~effektiv
+održiv | nachhaltig | aj | na | Trebamo *održiv* turizam. | Wir brauchen nachhaltigen Tourismus. | Weiblich: održiva.
+pouzdan | zuverlässig | aj | me | Marko je *pouzdan* suradnik. | Marko ist ein zuverlässiger Mitarbeiter. | Weiblich: pouzdana. ;; ~verlässlich
+tvrdoglav | stur, dickköpfig | aj | me | *Tvrdoglav* je kao magarac. | Er ist stur wie ein Esel. | Wörtlich: „hartköpfig“. Weiblich: tvrdoglava.
+znatiželjan | neugierig | aj | me | Dječak je vrlo *znatiželjan*. | Der Junge ist sehr neugierig. | Weiblich: znatiželjna.
+skroman | bescheiden | aj | me | Unatoč uspjehu ostao je *skroman*. | Trotz des Erfolgs blieb er bescheiden. | Weiblich: skromna.
+iskren | ehrlich, aufrichtig | aj | me | Budi *iskren* prema meni. | Sei ehrlich zu mir. | Weiblich: iskrena.
+sebičan | egoistisch, selbstsüchtig | aj | me | Ne budi tako *sebičan*. | Sei nicht so egoistisch. | Weiblich: sebična.
+razočaran | enttäuscht | aj | me | Bio sam *razočaran* rezultatom. | Ich war vom Ergebnis enttäuscht. | Mit Instrumental. Weiblich: razočarana.
+oduševljen | begeistert | aj | me | *Oduševljen* sam knjigom. | Ich bin von dem Buch begeistert. | Mit Instrumental. Weiblich: oduševljena.
+svjestan | bewusst | aj | me | *Svjestan* sam opasnosti. | Ich bin mir der Gefahr bewusst. | Mit Genitiv. Weiblich: svjesna.
+složen | komplex, kompliziert | aj | gr | To je *složen* problem. | Das ist ein komplexes Problem. | Weiblich: složena.
+očit | offensichtlich | aj | gr | Razlog je *očit*. | Der Grund ist offensichtlich. | Weiblich: očita.
+neizbježan | unvermeidlich | aj | gr | Sukob je bio *neizbježan*. | Der Konflikt war unvermeidlich. | Weiblich: neizbježna.
+nužan | notwendig | aj | gr | Ovaj korak je *nužan*. | Dieser Schritt ist notwendig. | Weiblich: nužna. ;; ~nötig
+dostupan | verfügbar, erreichbar | aj | gr | Apartman je *dostupan* od lipnja. | Das Apartment ist ab Juni verfügbar. | Weiblich: dostupna.
+trajan | dauerhaft | aj | zz | Tražimo *trajan* mir. | Wir suchen dauerhaften Frieden. | Weiblich: trajna.
+privremen | vorübergehend, provisorisch | aj | zz | Ovo je samo *privremen* smještaj. | Das ist nur eine vorübergehende Unterkunft. | Weiblich: privremena.
